@@ -8,21 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:10:08 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
     </item>
     <item>
+      <title>Worst Ohio State-Michigan game in 60 years should leave fans of both feeling upset</title>
+      <link>https://www.nytimes.com/athletic/7819454/2026/11/28/ohio-state-michigan-shutout-day-whittingham/</link>
+      <description>Ohio State's 45-0 domination of Michigan on Saturday actually spoke ill of how both teams' seasons ended up in 2026.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819454/2026/11/28/ohio-state-michigan-shutout-day-whittingham/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ohio State finds hope by humiliating Michigan. Will rivalry shutout doom Kyle Whittingham?</title>
       <link>https://www.nytimes.com/athletic/7819321/2026/11/28/ohio-state-michigan-score-football-recap/</link>
-      <description>Ohio State handed Michigan its worst loss in the history of the rivalry as Jeremiah Smith added to his Heisman Trophy campaign.</description>
+      <description>Ohio State handed Michigan its worst loss in the history, 45-0, of the rivalry as Jeremiah Smith added to his Heisman Trophy campaign.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7819321/2026/11/28/ohio-state-michigan-score-football-recap/</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ohio State, Michigan benches clear as rivalry scuffles escalate with Buckeyes dominating</title>
+      <title>Multiple Ohio State-Michigan scuffles break out, benches clear in 45-0 rout</title>
       <link>https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</link>
       <description>Michigan and Ohio State players got into multiple fights during (and before) their rivalry game on Saturday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</guid>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7800881/2026/11/21/ohio-state-nebraska-score-football-recap/</link>
       <description>Nebraska upset No. 14 Ohio State 31-28 on Saturday for the biggest win of the Matt Rhule era, knocking the Buckeyes off the Playoff bubble.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7800881/2026/11/21/ohio-state-nebraska-score-football-recap/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>We looked at College Football Playoff blind resumes. The results were surprising: Bubble Watch</title>
-      <link>https://www.nytimes.com/athletic/7790313/2026/11/21/college-football-playoff-bubble-team-resumes/</link>
-      <description>What happens when you take team names away and look at eight resumes for the final four Playoff spots?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7790313/2026/11/21/college-football-playoff-bubble-team-resumes/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
