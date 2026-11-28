@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:13:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:09:34 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Ohio State, Michigan benches clear as rivalry scuffles escalate with Buckeyes dominating</title>
+      <link>https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</link>
+      <description>Michigan and Ohio State players got into multiple fights during (and before) their rivalry game on Saturday.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Big Ten title game scenarios reset: How Iowa, Wisconsin wins alter picture</title>
@@ -174,13 +181,6 @@
       <description>The weekend slate has only one ranked matchup, but it's rife with games that have CFP and conference title implications.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7795512/2026/11/20/college-football-week-12-top-10-games-georgia-south-carolina-lsu-tennessee-and-more/</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nebraska beats Ohio State! Really! College football Week 12 oddly specific predictions</title>
-      <link>https://www.nytimes.com/athletic/7792942/2026/11/19/college-football-week-12-predictions-nebraska/</link>
-      <description>Can UCLA remain undefeated and win at Michigan? Will LSU hand Tennessee its third loss? Can Indiana survive a trip to Washington?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7792942/2026/11/19/college-football-week-12-predictions-nebraska/</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
