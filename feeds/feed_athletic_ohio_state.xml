@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:10:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:10:38 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Michigan's postgame meal catches fire after blowout loss to rival Ohio State</title>
+      <link>https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/</link>
+      <description>The Wolverines’ 45-point loss to Ohio State on Saturday was their worst in the 122-year rivalry history.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Worst Ohio State-Michigan game in 60 years should leave fans of both feeling upset</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7801319/2026/11/21/ohio-state-ryan-day-nebraska-playoff/</link>
       <description>The Nebraska loss continued troubling trends for Ohio State, the preseason No. 1 team that is now out of the Playoff race.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7801319/2026/11/21/ohio-state-ryan-day-nebraska-playoff/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nebraska finally does it: First ranked win since 2016 ends Ohio State's CFP hopes for good</title>
-      <link>https://www.nytimes.com/athletic/7800881/2026/11/21/ohio-state-nebraska-score-football-recap/</link>
-      <description>Nebraska upset No. 14 Ohio State 31-28 on Saturday for the biggest win of the Matt Rhule era, knocking the Buckeyes off the Playoff bubble.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7800881/2026/11/21/ohio-state-nebraska-score-football-recap/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
