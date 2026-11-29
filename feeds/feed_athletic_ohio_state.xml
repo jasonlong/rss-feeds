@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:16:10 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>College Football Playoff bracket predictions: Iowa in, Alabama out and an Indiana-UCLA play-in</title>
+      <link>https://www.nytimes.com/athletic/7820427/2026/11/29/college-football-playoff-bracket-predictions-iowa-alabama/</link>
+      <description>Alabama and UCLA, Nos. 3 and 4 just two weeks ago, could both ultimately miss the Playoff.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7820427/2026/11/29/college-football-playoff-bracket-predictions-iowa-alabama/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>College football's Rivalry Week gets feisty: Brawls, shoving matches and scuffles abound</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7805366/2026/11/22/submit-a-question-for-stewart-mandels-college-football-mailbag-369/</link>
       <description>We’re almost at the finish line. What’s on your mind? Leave your questions here. Please include your city.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7805366/2026/11/22/submit-a-question-for-stewart-mandels-college-football-mailbag-369/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AP Top 25: UCLA, Indiana tumble as Wake Forest earns best college football ranking ever</title>
-      <link>https://www.nytimes.com/athletic/7802887/2026/11/22/ap-top-25-college-football-week-12/</link>
-      <description>Georgia, Utah, Notre Dame, Miami and Texas make up the top five spots in the latest AP Top 25 college football rankings.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7802887/2026/11/22/ap-top-25-college-football-week-12/</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
