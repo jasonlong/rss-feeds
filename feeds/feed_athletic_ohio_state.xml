@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:12:08 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>AP Top 25: Alabama tumbles to 13th in college football rankings, behind Indiana, Iowa, USC</title>
+      <link>https://www.nytimes.com/athletic/7820931/2026/11/29/ap-top-25-college-football-week-13-rankings/</link>
+      <description>Georgia, Utah, Notre Dame, Miami and Texas make up the top five of the latest AP Top 25 poll. How did the rest of the rankings shake out?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7820931/2026/11/29/ap-top-25-college-football-week-13-rankings/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>College Football Playoff bracket predictions: Iowa in, Alabama out and an Indiana-UCLA play-in</title>
@@ -174,13 +181,6 @@
       <description>There's one week left to go in the FBS regular season. Where does everyone stand?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7805058/2026/11/23/college-football-fbs-team-rankings-138/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Submit a question for Stewart Mandel's College Football Mailbag</title>
-      <link>https://www.nytimes.com/athletic/7805366/2026/11/22/submit-a-question-for-stewart-mandels-college-football-mailbag-369/</link>
-      <description>We’re almost at the finish line. What’s on your mind? Leave your questions here. Please include your city.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7805366/2026/11/22/submit-a-question-for-stewart-mandels-college-football-mailbag-369/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
