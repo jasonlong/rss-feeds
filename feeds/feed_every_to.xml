@@ -8,7 +8,52 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:18:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:14:24 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft's CEO W ants Every Company to Own Its Own Model</title>
+      <link>https://every.to/context-window/microsoft-s-ceo-wants-every-company-to-own-its-own-model</link>
+      <guid isPermaLink="false">https://every.to/context-window/microsoft-s-ceo-wants-every-company-to-own-its-own-model</guid>
+    </item>
+    <item>
+      <title>Vibe Check: Duet—Anthropic's Always-on Agent</title>
+      <link>https://every.to/vibe-check/vibe-check-duet-anthropic-s-always-on-agent</link>
+      <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-duet-anthropic-s-always-on-agent</guid>
+    </item>
+    <item>
+      <title>We Gave Every Employee an AI Agent. Here's W hat We're Doing Differently Now.</title>
+      <link>https://every.to/source-code/we-gave-every-employee-an-ai-agent-here-s-what-we-re-doing-differently-now</link>
+      <guid isPermaLink="false">https://every.to/source-code/we-gave-every-employee-an-ai-agent-here-s-what-we-re-doing-differently-now</guid>
+    </item>
+    <item>
+      <title>How I P olish Software That Agents Built</title>
+      <link>https://every.to/source-code/how-i-polish-software-that-agents-built</link>
+      <guid isPermaLink="false">https://every.to/source-code/how-i-polish-software-that-agents-built</guid>
+    </item>
+    <item>
+      <title>I Vibe Coded a S ecurity Risk</title>
+      <link>https://every.to/working-overtime/i-vibe-coded-a-security-risk</link>
+      <guid isPermaLink="false">https://every.to/working-overtime/i-vibe-coded-a-security-risk</guid>
+    </item>
+    <item>
+      <title>How to Create Your O wn Personal AI Benchmark</title>
+      <link>https://every.to/also-true-for-humans/how-to-create-your-own-personal-ai-benchmark</link>
+      <guid isPermaLink="false">https://every.to/also-true-for-humans/how-to-create-your-own-personal-ai-benchmark</guid>
+    </item>
+    <item>
+      <title>Vibe Check: Gemini 4 Argon Puts G oogle Back On the Frontier</title>
+      <link>https://every.to/vibe-check/vc-gemini-4-argon-puts-google-back-on-the-frontier</link>
+      <guid isPermaLink="false">https://every.to/vibe-check/vc-gemini-4-argon-puts-google-back-on-the-frontier</guid>
+    </item>
+    <item>
+      <title>Mini-Vibe Check: Four New G eminis. When Should You Pick Neon?</title>
+      <link>https://every.to/vibe-check/mini-vibe-check-four-new-geminis-when-should-you-pick-neon</link>
+      <guid isPermaLink="false">https://every.to/vibe-check/mini-vibe-check-four-new-geminis-when-should-you-pick-neon</guid>
+    </item>
+    <item>
+      <title>Stop Telling AI How You W rite. Show It.</title>
+      <link>https://every.to/context-window/stop-telling-ai-how-you-write-show-it</link>
+      <guid isPermaLink="false">https://every.to/context-window/stop-telling-ai-how-you-write-show-it</guid>
+    </item>
     <item>
       <title>Where Does Your Attention Go When AI Does Your Work?</title>
       <link>https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work</link>
@@ -38,32 +83,11 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Stop Telling AI How You Write. Show It.</title>
-      <link>https://every.to/context-window/stop-telling-ai-how-you-write-show-it</link>
-      <description>Plus: Our Vibe Checks of GPT-6.2 and Gemini 4 Neon, Satya Nadella’s case for having a model of your own, and what we let agents buy</description>
-      <guid isPermaLink="false">https://every.to/context-window/stop-telling-ai-how-you-write-show-it</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mini-Vibe Check: Four New Geminis. When Should You Pick Neon?</title>
-      <link>https://every.to/vibe-check/mini-vibe-check-four-new-geminis-when-should-you-pick-neon</link>
-      <description>After testing Google’s newest model on drafts, decks, and code, we’d pick it for work we can steer, Hydrogen for cheaper runs, and Carbon for longer builds</description>
-      <guid isPermaLink="false">https://every.to/vibe-check/mini-vibe-check-four-new-geminis-when-should-you-pick-neon</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>What We Let Our Agents Buy</title>
       <link>https://every.to/context-window/what-we-let-our-agents-buy</link>
       <description>Plus: why AI rollouts fail on people, not models, and how our staff writer built her own word processor</description>
       <guid isPermaLink="false">https://every.to/context-window/what-we-let-our-agents-buy</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft's CEO Wants Every Company to Own Its Own Model</title>
-      <link>https://every.to/context-window/microsoft-s-ceo-wants-every-company-to-own-its-own-model</link>
-      <description>Plus: Why AI could mean fewer software seats, which models Every’s team uses, and Notion CEO Ivan Zhao on when to build your own tools</description>
-      <guid isPermaLink="false">https://every.to/context-window/microsoft-s-ceo-wants-every-company-to-own-its-own-model</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Vibe Check: GPT-6.2 Astra and Sol Leave Us Wanting More</title>
@@ -101,25 +125,11 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Vibe Check: Duet—Anthropic's Always-on Agent</title>
-      <link>https://every.to/vibe-check/vibe-check-duet-anthropic-s-always-on-agent</link>
-      <description>Anthropic’s personal agent is the first one we’d call a pro tool, even with the plumbing still unfinished</description>
-      <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-duet-anthropic-s-always-on-agent</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>How Codex Happened</title>
       <link>https://every.to/p/how-codex-happened</link>
       <description>Inside OpenAI’s comeback in coding, from a failed launch to the app that took over ChatGPT</description>
       <guid isPermaLink="false">https://every.to/p/how-codex-happened</guid>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vibe Check: Gemini 4 Argon Puts Google Back On the Frontier</title>
-      <link>https://every.to/vibe-check/vc-gemini-4-argon-puts-google-back-on-the-frontier</link>
-      <description>A breakthrough for Google loyalists, and a great option for frontier hoppers—if they can deal with its outdated harness</description>
-      <guid isPermaLink="false">https://every.to/vibe-check/vc-gemini-4-argon-puts-google-back-on-the-frontier</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How to Get Better at AI by Asking AI</title>
@@ -136,13 +146,6 @@
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How to Create Your Own Personal AI Benchmark</title>
-      <link>https://every.to/also-true-for-humans/how-to-create-your-own-personal-ai-benchmark</link>
-      <description>Choose the best model for the work you do</description>
-      <guid isPermaLink="false">https://every.to/also-true-for-humans/how-to-create-your-own-personal-ai-benchmark</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>What Writers Who Use AI Want You to Know</title>
       <link>https://every.to/p/what-writers-who-use-ai-want-you-to</link>
       <description>Five professional writers share how they use AI, where it disappoints them, and what they still insist on doing themselves</description>
@@ -157,32 +160,11 @@
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>I Vibe Coded a Security Risk</title>
-      <link>https://every.to/working-overtime/i-vibe-coded-a-security-risk</link>
-      <description>The app worked. Nobody, including me, had checked whether it was safe.</description>
-      <guid isPermaLink="false">https://every.to/working-overtime/i-vibe-coded-a-security-risk</guid>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How I Polish Software That Agents Built</title>
-      <link>https://every.to/source-code/how-i-polish-software-that-agents-built</link>
-      <description>Polish is the final step of compound engineering: using the app myself and telling the agent what feels off until it doesn't</description>
-      <guid isPermaLink="false">https://every.to/source-code/how-i-polish-software-that-agents-built</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Compound Engineering Gets an Upgrade</title>
       <link>https://every.to/p/compound-engineering-gets-an-upgrade</link>
       <description>The AI-native engineering philosophy has expanded from four steps to eight</description>
       <guid isPermaLink="false">https://every.to/p/compound-engineering-gets-an-upgrade</guid>
       <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>We Gave Every Employee an AI Agent. Here's What We're Doing Differently Now.</title>
-      <link>https://every.to/source-code/we-gave-every-employee-an-ai-agent-here-s-what-we-re-doing-differently-now</link>
-      <description>We’ve been working on a big release on the future of work for next week, shaped by what we learned from building Plus One</description>
-      <guid isPermaLink="false">https://every.to/source-code/we-gave-every-employee-an-ai-agent-here-s-what-we-re-doing-differently-now</guid>
-      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code for Product Managers</title>
