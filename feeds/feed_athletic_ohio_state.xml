@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:12:55 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Heisman Trophy odds: Jeremiah Smith huge favorite to win award after OSU rolls Michigan</title>
+      <link>https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</link>
+      <description>Jeremiah Smith is viewed as a near-lock to win the Heisman Trophy. Can any other contenders flip things in the final week?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Re-ranking 138 college football teams after the 2026 regular season: Good luck, CFP committee</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7806787/2026/11/23/michigan-ohio-state-preview-mailbag-questions/</link>
       <description>Ohio State and Michigan have both dealt with a lot of angst this season. What questions about the Buckeyes and Wolverines do you have?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7806787/2026/11/23/michigan-ohio-state-preview-mailbag-questions/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Heisman Trophy odds: Jeremiah Smith is clear favorite, but Devon Dampier is making his case</title>
-      <link>https://www.nytimes.com/athletic/7804637/2026/11/23/heisman-trophy-odds-jeremiah-smith-devon-dampier/</link>
-      <description>Jeremiah Smith is the overwhelming favorite to win the Heisman Trophy, although he will need to make a bit of history to win the award.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7804637/2026/11/23/heisman-trophy-odds-jeremiah-smith-devon-dampier/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
