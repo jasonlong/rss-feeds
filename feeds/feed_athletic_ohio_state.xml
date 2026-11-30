@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:14:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:12:33 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Re-ranking 138 college football teams: Alabama is on the bubble, again</title>
+      <link>https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/</link>
+      <description>Alabama hasn't always gotten the benefit of the doubt from the committee. People remember the times it got in, not the time it didn't.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AP Top 25: Alabama tumbles to 13th in college football rankings, behind Indiana, Iowa, USC</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7804637/2026/11/23/heisman-trophy-odds-jeremiah-smith-devon-dampier/</link>
       <description>Jeremiah Smith is the overwhelming favorite to win the Heisman Trophy, although he will need to make a bit of history to win the award.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7804637/2026/11/23/heisman-trophy-odds-jeremiah-smith-devon-dampier/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Re-ranking 138 college football teams: Big Ten's bad luck and a showdown to avoid No. 138</title>
-      <link>https://www.nytimes.com/athletic/7805058/2026/11/23/college-football-fbs-team-rankings-138/</link>
-      <description>There's one week left to go in the FBS regular season. Where does everyone stand?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7805058/2026/11/23/college-football-fbs-team-rankings-138/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
