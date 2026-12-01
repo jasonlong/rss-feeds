@@ -8,7 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:15:35 +0000</lastBuildDate>
+    <item>
+      <title>NFL Week 13 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
     <item>
       <title>How should the Steelers' Aaron Rodgers chapter be remembered?</title>
       <link>https://www.nytimes.com/athletic/7826643/2026/12/01/aaron-rodgers-steelers-release/</link>
@@ -24,7 +29,7 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NFL playoff picture, Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC</title>
+      <title>NFL playoff picture after Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC</title>
       <link>https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/</link>
       <description>Will any team catch the Bills or the 49ers in the races for the No. 1 seeds? Can the surging Rams hang on to their playoff spot?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/</guid>
@@ -175,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7812966/2026/11/25/aaron-rodgers-steelers-release-mike-mccarthy-career/</link>
       <description>In perhaps his final act as an NFL quarterback, Rodgers burned down the Pittsburgh Steelers on live TV. It was an outrageously loud ending.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7812966/2026/11/25/aaron-rodgers-steelers-release-mike-mccarthy-career/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aaron Rodgers-Mike McCarthy meltdown reveals a Steelers organization in full disarray</title>
-      <link>https://www.nytimes.com/athletic/7813027/2026/11/25/aaron-rodgers-mike-mccarthy-steelers-owners-rooney-family/</link>
-      <description>We might look back at this week's trainwreck as the moment we understood just how bad things have gotten in Steel City.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7813027/2026/11/25/aaron-rodgers-mike-mccarthy-steelers-owners-rooney-family/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
