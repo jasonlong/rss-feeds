@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:16:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:15:30 +0000</lastBuildDate>
+    <item>
+      <title>How should the Steelers' Aaron Rodgers chapter be remembered?</title>
+      <link>https://www.nytimes.com/athletic/7826643/2026/12/01/aaron-rodgers-steelers-release/</link>
+      <description>The quarterback brought the expected drama (and then some), but never delivered the playoff victory he was expected to deliver.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7826643/2026/12/01/aaron-rodgers-steelers-release/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NFL Week 13 power rankings: 49ers, Bills, Bears on top, but questions remain for everyone</title>
+      <link>https://www.nytimes.com/athletic/7825374/2026/12/01/nfl-power-rankings-week-13-49ers-bills-bears-questions/</link>
+      <description>This week sees the NFL's elite continuing to separate themselves from the pack as we ask an important question about each of the 32 teams.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7825374/2026/12/01/nfl-power-rankings-week-13-49ers-bills-bears-questions/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>NFL playoff picture, Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC</title>
       <link>https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/</link>
@@ -168,20 +182,6 @@
       <link>https://www.nytimes.com/athletic/7813027/2026/11/25/aaron-rodgers-mike-mccarthy-steelers-owners-rooney-family/</link>
       <description>We might look back at this week's trainwreck as the moment we understood just how bad things have gotten in Steel City.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7813027/2026/11/25/aaron-rodgers-mike-mccarthy-steelers-owners-rooney-family/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pat McAfee gave Aaron Rodgers a clean pocket to unload during live interview of a lifetime</title>
-      <link>https://www.nytimes.com/athletic/7812438/2026/11/25/aaron-rodgers-pat-mcafee-interview-mike-mccarthy-steelers/</link>
-      <description>McAfee is typically the center of attention. In a stunning interview with Rodgers, the host smartly gave his guest room.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812438/2026/11/25/aaron-rodgers-pat-mcafee-interview-mike-mccarthy-steelers/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Steelers release Aaron Rodgers after QB accuses Mike McCarthy of sleeping in meetings</title>
-      <link>https://www.nytimes.com/athletic/7812374/2026/11/25/aaron-rodgers-mike-mccarthy-sleeping/</link>
-      <description>The four-time MVP was released after a scorched-earth interview with Pat McAfee, saying his coach could be heard snoring in QB meetings.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812374/2026/11/25/aaron-rodgers-mike-mccarthy-sleeping/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

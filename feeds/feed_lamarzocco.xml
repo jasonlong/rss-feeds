@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:16:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:15:18 +0000</lastBuildDate>
+    <item>
+      <title>Introducing the Future Baristas Collection</title>
+      <link>https://home.lamarzoccousa.com/introducing-the-future-baristas-collection/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/introducing-the-future-baristas-collection/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>broadcast coffee roasters x la marzocco home</title>
       <link>https://home.lamarzoccousa.com/broadcast-coffee-roasters-x-la-marzocco-home/</link>
@@ -146,6 +152,12 @@
       <link>https://home.lamarzoccousa.com/the-espresso-house-with-tjs-coffee-adventures/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/the-espresso-house-with-tjs-coffee-adventures/</guid>
       <pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>zest specialty coffee roasters x la marzocco home</title>
+      <link>https://home.lamarzoccousa.com/zest-specialty-coffee-roasters-x-la-marzocco-home/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/zest-specialty-coffee-roasters-x-la-marzocco-home/</guid>
+      <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Siri Shortcuts for La Marzocco App</title>
@@ -334,6 +346,12 @@
       <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Guide: Coffee Station by La Marzocco</title>
+      <link>https://home.lamarzoccousa.com/a-guide-to-coffee-station/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/a-guide-to-coffee-station/</guid>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Guide: Connecting the Linea Mini to the La Marzocco App</title>
       <link>https://home.lamarzoccousa.com/connect-the-linea-mini-to-the-la-marzocco-app/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/connect-the-linea-mini-to-the-la-marzocco-app/</guid>
@@ -496,6 +514,12 @@
       <pubDate>Fri, 31 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>night swim coffee x la marzocco home</title>
+      <link>https://home.lamarzoccousa.com/night-swim-x-la-marzocco-home-2/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/night-swim-x-la-marzocco-home-2/</guid>
+      <pubDate>Tue, 30 Apr 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>deadstock x la marzocco home</title>
       <link>https://home.lamarzoccousa.com/deadstock-x-la-marzocco-home/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/deadstock-x-la-marzocco-home/</guid>
@@ -517,12 +541,6 @@
       <title>Experimenting with Pressure &amp; Espresso on the Linea Mini</title>
       <link>https://home.lamarzoccousa.com/experimenting-with-pressure-espresso-on-the-linea-mini/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/experimenting-with-pressure-espresso-on-the-linea-mini/</guid>
-      <pubDate>Wed, 14 Feb 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using Brew-by-Weight with the Linea Mini</title>
-      <link>https://home.lamarzoccousa.com/using-brew-by-weight-with-the-linea-mini/</link>
-      <guid isPermaLink="false">https://home.lamarzoccousa.com/using-brew-by-weight-with-the-linea-mini/</guid>
       <pubDate>Wed, 14 Feb 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -632,6 +650,12 @@
       <link>https://home.lamarzoccousa.com/why-buy-a-home-espresso-grinder/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/why-buy-a-home-espresso-grinder/</guid>
       <pubDate>Thu, 16 Nov 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parlor x La Marzocco Home</title>
+      <link>https://home.lamarzoccousa.com/parlor-x-la-marzocco-home/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/parlor-x-la-marzocco-home/</guid>
+      <pubDate>Mon, 06 Nov 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Mystery of the Hissing Vacuum Breaker</title>
@@ -790,12 +814,6 @@
       <pubDate>Thu, 10 Nov 2022 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Using a Burr Espresso Grinder</title>
-      <link>https://home.lamarzoccousa.com/using-a-burr-espresso-grinder/</link>
-      <guid isPermaLink="false">https://home.lamarzoccousa.com/using-a-burr-espresso-grinder/</guid>
-      <pubDate>Thu, 10 Nov 2022 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Espresso Workflow</title>
       <link>https://home.lamarzoccousa.com/espresso-workflow/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/espresso-workflow/</guid>
@@ -914,6 +932,12 @@
       <link>https://home.lamarzoccousa.com/espresso-tasting-experiment/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/espresso-tasting-experiment/</guid>
       <pubDate>Mon, 31 Jan 2022 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DOMA x La Marzocco Home</title>
+      <link>https://home.lamarzoccousa.com/doma-x-la-marzocco-home/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/doma-x-la-marzocco-home/</guid>
+      <pubDate>Wed, 26 Jan 2022 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>East One x La Marzocco Home</title>
@@ -1198,6 +1222,12 @@
       <pubDate>Tue, 31 Mar 2020 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Introducing La Marzocco Home Connected Espresso Machines</title>
+      <link>https://home.lamarzoccousa.com/introducing-la-marzocco-home-connected-espresso-machines/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/introducing-la-marzocco-home-connected-espresso-machines/</guid>
+      <pubDate>Tue, 03 Mar 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Fulcrum Coffee: March 2020</title>
       <link>https://home.lamarzoccousa.com/fulcrum-coffee-march-2020/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/fulcrum-coffee-march-2020/</guid>
@@ -1334,12 +1364,6 @@
       <link>https://home.lamarzoccousa.com/intelligentsia-coffee-may-2019/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/intelligentsia-coffee-may-2019/</guid>
       <pubDate>Mon, 29 Apr 2019 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open House Bay Area 2019</title>
-      <link>https://home.lamarzoccousa.com/open-house-bay-area-2019/</link>
-      <guid isPermaLink="false">https://home.lamarzoccousa.com/open-house-bay-area-2019/</guid>
-      <pubDate>Tue, 23 Apr 2019 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Looking For an Espresso Machine?</title>
@@ -1480,6 +1504,12 @@
       <pubDate>Tue, 11 Dec 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>December 2018: Dapper &amp; Wise Espresso Specs</title>
+      <link>https://home.lamarzoccousa.com/december-2018-dapper-wise-espresso-specs/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/december-2018-dapper-wise-espresso-specs/</guid>
+      <pubDate>Mon, 26 Nov 2018 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>11 Espresso Gifts for the Home Barista</title>
       <link>https://home.lamarzoccousa.com/11-espresso-gifts-for-the-home-barista/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/11-espresso-gifts-for-the-home-barista/</guid>
@@ -1618,12 +1648,6 @@
       <pubDate>Mon, 02 Apr 2018 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>April 2018: George Howell Coffee Espresso Specs</title>
-      <link>https://home.lamarzoccousa.com/george-howell-coffee-aprils-espresso-subscription/</link>
-      <guid isPermaLink="false">https://home.lamarzoccousa.com/george-howell-coffee-aprils-espresso-subscription/</guid>
-      <pubDate>Tue, 27 Mar 2018 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>10 Incredible Places We’ve Seen the Linea Mini</title>
       <link>https://home.lamarzoccousa.com/10-incredible-places-weve-seen-the-linea-mini/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/10-incredible-places-weve-seen-the-linea-mini/</guid>
@@ -1760,6 +1784,12 @@
       <link>https://home.lamarzoccousa.com/demystifying-the-gs3-mp-or-av/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/demystifying-the-gs3-mp-or-av/</guid>
       <pubDate>Mon, 10 Jul 2017 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>July 2017: Four Barrel Espresso Specs</title>
+      <link>https://home.lamarzoccousa.com/july-espresso-subscription/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/july-espresso-subscription/</guid>
+      <pubDate>Wed, 28 Jun 2017 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>La Marzocco Home Open House: Los Angeles</title>
@@ -2042,6 +2072,12 @@
       <link>https://home.lamarzoccousa.com/history-of-the-pid/</link>
       <guid isPermaLink="false">https://home.lamarzoccousa.com/history-of-the-pid/</guid>
       <pubDate>Thu, 15 Oct 2015 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linea Mini Stock Update</title>
+      <link>https://home.lamarzoccousa.com/linea-mini-stock-update/</link>
+      <guid isPermaLink="false">https://home.lamarzoccousa.com/linea-mini-stock-update/</guid>
+      <pubDate>Fri, 09 Oct 2015 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sitting Down With Larry Fong</title>
