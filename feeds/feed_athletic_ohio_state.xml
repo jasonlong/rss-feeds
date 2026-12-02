@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:15:32 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Notre Dame holds slight lead over Miami for Class of 2027 recruiting crown</title>
+      <link>https://www.nytimes.com/athletic/7831767/2026/12/02/college-football-recruiting-signing-day-notre-dame-miami/</link>
+      <description>Notre Dame and Miami combined to sign 11 of the 35 five-star prospects in the 247Sports Composite.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831767/2026/12/02/college-football-recruiting-signing-day-notre-dame-miami/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ranking every Big Ten championship game, before Indiana and UCLA bring down the curtain</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7807476/2026/11/24/college-football-playoff-bracket-predictions-latest/</link>
       <description>Texas is up to No. 3 in the College Football Playoff rankings, though Alabama fell to No. 6 and Indiana plummeted to 14th.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7807476/2026/11/24/college-football-playoff-bracket-predictions-latest/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who's winning Heisman Trophy? Devon Dampier moves up, Jeremiah Smith runaway after Week 12</title>
-      <link>https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/</link>
-      <description>Dampier appears closer than any of the contenders behind Smith to securing an invite to New York as a finalist.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
