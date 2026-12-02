@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:14:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:21:13 +0000</lastBuildDate>
     <item>
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>Steelers safety DeShon Elliott to go on injured reserve: Source</title>
+      <link>https://www.nytimes.com/athletic/7831307/2026/12/02/deshon-elliott-pittsurgh-steelers-ir/</link>
+      <description>Elliott has been hampered by a knee injury since last season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831307/2026/12/02/deshon-elliott-pittsurgh-steelers-ir/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mike McCarthy arrived as the Steelers' 'stepdad.' Amid Aaron Rodgers drama, is his job safe?</title>
@@ -92,17 +99,17 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Aaron Rodgers attempted a coup. Is there a team that would take him on now?</title>
-      <link>https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</link>
-      <description>Whether his actions were justified or not, they will be a factor for any team that might consider signing him.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Who’s the real turkey in the Rodgers-McCarthy Steelers breakup? Plus AFC North bargains, picks</title>
       <link>https://www.nytimes.com/athletic/7812674/2026/11/27/rodgers-mccarthy-steelers-breakup-afc-north-thanksgiving/</link>
       <description>The AFC North Whiparound covers an explosive breakup, the division’s playoff future and more.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7812674/2026/11/27/rodgers-mccarthy-steelers-breakup-afc-north-thanksgiving/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aaron Rodgers attempted a coup. Is there a team that would take him on now?</title>
+      <link>https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</link>
+      <description>Whether his actions were justified or not, they will be a factor for any team that might consider signing him.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7813068/2026/11/25/aaron-rodgers-pat-mcafee-interview-teammates-criticism/</link>
       <description>T.J. Lang, a former Packers offensive guard, said Rodgers had a “victim mentality,” and Greg Jennings called the comments "distasteful."</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7813068/2026/11/25/aaron-rodgers-pat-mcafee-interview-teammates-criticism/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RIP, Steelers as we knew them. The 'standard is the standard' team is now a laughingstock</title>
-      <link>https://www.nytimes.com/athletic/7813066/2026/11/25/steelers-aaron-rodgers-rooney-family-mike-mccarthy-fallout/</link>
-      <description>On Wednesday, we buried the Steelers. Aaron Rodgers did the deed, gave the eulogy and shoveled the dirt on a once-great franchise.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7813066/2026/11/25/steelers-aaron-rodgers-rooney-family-mike-mccarthy-fallout/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
