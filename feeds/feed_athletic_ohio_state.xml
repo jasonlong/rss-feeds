@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:16:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:16:06 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Ranking every Big Ten championship game, before Indiana and UCLA bring down the curtain</title>
+      <link>https://www.nytimes.com/athletic/7828459/2026/12/02/big-ten-championship-game-rankings-indiana-ucla/</link>
+      <description>With three alignments in 15 years and several uneven matchups, each game has had its own character.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7828459/2026/12/02/big-ten-championship-game-rankings-indiana-ucla/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>College Football Playoff rankings: Iowa moves into bracket, with USC and Alabama out</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/</link>
       <description>Dampier appears closer than any of the contenders behind Smith to securing an invite to New York as a finalist.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is being an Ohio State Buckeyes football fan actually fun?</title>
-      <link>https://www.nytimes.com/athletic/7806413/2026/11/24/ohio-state-football-fans/</link>
-      <description>Few programs know winning like Ohio State. But does the stress around losses outweigh the highs of winning for fans? It depends who you ask.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7806413/2026/11/24/ohio-state-football-fans/</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
