@@ -8,11 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:15:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:24:17 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Who's winning Heisman Trophy? Jeremiah Smith may have it locked up entering championship weekend</title>
+      <link>https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</link>
+      <description>With one weekend to go until ballots are due, the Ohio State wide receiver holds a commanding lead in our poll.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What we learned about Ohio State's top-5 recruiting class on a signing day free from drama</title>
+      <link>https://www.nytimes.com/athletic/7831655/2026/12/03/ohio-state-recruiting-class-2027/</link>
+      <description>Ohio State loaded up on quality offensive and defensive linemen as it signed 24 recruits in a highly regarded class Wednesday.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831655/2026/12/03/ohio-state-recruiting-class-2027/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Notre Dame holds slight lead over Miami for Class of 2027 recruiting crown</title>
@@ -167,20 +181,6 @@
       <description>Ohio State's problems, LSU's conflict with the SEC, Gio Lopez's breakout, Jeremiah Smith's Heisman chances and more of your CFB questions.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7810822/2026/11/25/ohio-state-ryan-day-lsu-sec-mandels-mailbag/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The comprehensive guide to the college football quarterback transfer market</title>
-      <link>https://www.nytimes.com/athletic/7808827/2026/11/25/college-football-quarterbacks-transfer-portal/</link>
-      <description>Some of college football's most prominent programs will look to the portal for a QB. Which ones might be available?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7808827/2026/11/25/college-football-quarterbacks-transfer-portal/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>College Football Playoff rankings: Texas, Tennessee jump Bama as Indiana falls out of bracket</title>
-      <link>https://www.nytimes.com/athletic/7807476/2026/11/24/college-football-playoff-bracket-predictions-latest/</link>
-      <description>Texas is up to No. 3 in the College Football Playoff rankings, though Alabama fell to No. 6 and Indiana plummeted to 14th.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7807476/2026/11/24/college-football-playoff-bracket-predictions-latest/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
