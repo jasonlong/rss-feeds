@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:14:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:13:34 +0000</lastBuildDate>
     <item>
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>Lessons from Warren Buffett, applied to the NFL quarterback market</title>
+      <link>https://www.nytimes.com/athletic/7834831/2026/12/03/lessons-from-warren-buffett-applied-to-the-nfl-quarterback-market/</link>
+      <description>Four lessons from Buffett that the modern NFL could learn from.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7834831/2026/12/03/lessons-from-warren-buffett-applied-to-the-nfl-quarterback-market/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL hot seat watch: Which coaches deserve another year, and who needs to go?</title>
@@ -174,13 +181,6 @@
       <description>The NFL Thanksgiving week action keeps rolling. Here's what to know about Denver at Pittsburgh on Black Friday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7814560/2026/11/27/broncos-steelers-odds-picks-predictions-black-friday/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mike Tomlin cites 'general sadness' in Aaron Rodgers-Steelers saga: 'It's a dumpster fire'</title>
-      <link>https://www.nytimes.com/athletic/7815659/2026/11/26/mike-tomlin-interview-aaron-rodgers-steelers/</link>
-      <description>"I've presided over a few dumpster fires in my 19 years," Tomlin said at halftime of the Chiefs-Bills game. "But it certainly is upsetting."</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815659/2026/11/26/mike-tomlin-interview-aaron-rodgers-steelers/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
