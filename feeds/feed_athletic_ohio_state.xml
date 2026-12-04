@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:11:09 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds for 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal</title>
+      <link>https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/</link>
+      <description>The Buckeyes say they lack enough available players, despite a Big Ten rule requiring schools to accept bids from conference bowl partners.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Who's winning Heisman Trophy? Jeremiah Smith may have it locked up entering championship weekend</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7809595/2026/11/25/ohio-state-michigan-2016-jt-barrett-spot/</link>
       <description>Was J.T. Barrett short? It remains a defining question of the biggest rivalry in college football, 10 years later.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7809595/2026/11/25/ohio-state-michigan-2016-jt-barrett-spot/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mandel's Mailbag: Is Ohio State in danger of a slide? Will the SEC actually kick out LSU?</title>
-      <link>https://www.nytimes.com/athletic/7810822/2026/11/25/ohio-state-ryan-day-lsu-sec-mandels-mailbag/</link>
-      <description>Ohio State's problems, LSU's conflict with the SEC, Gio Lopez's breakout, Jeremiah Smith's Heisman chances and more of your CFB questions.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7810822/2026/11/25/ohio-state-ryan-day-lsu-sec-mandels-mailbag/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
