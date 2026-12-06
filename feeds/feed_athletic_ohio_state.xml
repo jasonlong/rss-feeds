@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:10:57 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Do the Big Ten's biggest programs love ball? Teams should make better effort to play in bowls</title>
+      <link>https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</link>
+      <description>For years, coaches talked about the value of extra practices and a chance to see young players in a game. Why has that changed?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>In final year of a 12-team format, a CFP first. No Alabama or Ohio State in the field</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7813053/2026/11/27/ohio-state-michigan-mailbag-stakes-coach-firing/</link>
       <description>This is the first time since 1966 that both Ohio State and Michigan enter their showdown with four or more losses.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7813053/2026/11/27/ohio-state-michigan-mailbag-stakes-coach-firing/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>College football rivalry week picks against the spread: UCLA-USC, Michigan-Ohio State, Auburn-Alabama, more</title>
-      <link>https://www.nytimes.com/athletic/7812009/2026/11/27/college-football-picks-spread-ohio-state-michigan-usc-ucla/</link>
-      <description>Our college football staff has picks against the spread for the biggest games on rivalry week.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812009/2026/11/27/college-football-picks-spread-ohio-state-michigan-usc-ucla/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
