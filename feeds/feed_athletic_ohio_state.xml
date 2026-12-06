@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:09:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:11:36 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>In final year of a 12-team format, a CFP first. No Alabama or Ohio State in the field</title>
+      <link>https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</link>
+      <description>The last time neither program had a chance to win the title entering the postseason was in 2013, the final year of the BCS title game.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AP Top 25: Wake Forest jumps to No. 4, Indiana to eighth in college football rankings</title>
@@ -174,13 +181,6 @@
       <description>Our college football staff has picks against the spread for the biggest games on rivalry week.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7812009/2026/11/27/college-football-picks-spread-ohio-state-michigan-usc-ucla/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DJ Jacobs, 5-star edge rusher, flips to Miami from Ohio State</title>
-      <link>https://www.nytimes.com/athletic/7815475/2026/11/26/dj-jacobs-miami-commit/</link>
-      <description>The 6-foot-5, 240-pound senior's decommitment from Ohio State comes after the Buckeyes' fall from College Football Playoff relevance.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815475/2026/11/26/dj-jacobs-miami-commit/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
