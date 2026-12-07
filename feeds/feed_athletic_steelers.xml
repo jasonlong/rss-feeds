@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:12:10 +0000</lastBuildDate>
     <item>
       <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</link>
@@ -23,6 +23,20 @@
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>The Steelers needed a dominant effort on defense and got it — again</title>
+      <link>https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</link>
+      <description>Pittsburgh's defense has stood up and taken control amid a stretch that could have torn the team apart.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Bears are roaring, and Todd Monken’s Browns are having a blast: Sando's Pick Six</title>
+      <link>https://www.nytimes.com/athletic/7844207/2026/12/07/bears-jaguars-caleb-williams-nfl-week-13/</link>
+      <description>We also dig into the Ravens' organizational erosion, a trend behind the increase in quarterback injuries and much more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7844207/2026/12/07/bears-jaguars-caleb-williams-nfl-week-13/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL playoff picture, Week 13: Patriots upset Bills, keep Buffalo from running away with AFC</title>
@@ -162,20 +176,6 @@
       <link>https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</link>
       <description>Find out how to watch the Denver Broncos play the Pittsburgh Steelers, with time, TV channel and streaming information.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Broncos vs. Steelers Black Friday game watch guide: Pittsburgh enters post-Aaron Rodgers era</title>
-      <link>https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</link>
-      <description>The 8-2 Broncos face the 6-4 Steelers, who now have Mason Rudolph at QB. The game is on Prime, but no subscription is required to watch it.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aaron Rodgers attempted a coup. Is there a team that would take him on now?</title>
-      <link>https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</link>
-      <description>Whether his actions were justified or not, they will be a factor for any team that might consider signing him.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

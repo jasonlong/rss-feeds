@@ -8,11 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:12:09 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Ready for 24-team Playoff era? Here's how the bracket would look with this year's rankings</title>
+      <link>https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</link>
+      <description>In a 24-team tournament, the SEC would have led all conferences with eight teams in the field, followed by the Big Ten with seven.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Re-ranking 138 college football teams — and explaining the CFP committee's biggest mistake</title>
+      <link>https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</link>
+      <description>After conference title games, Wake Forest climbs and Boise State and New Mexico make our top 25, after the committee left out every G6 team.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Who are the 12 College Football Playoff teams? How they got here and what to expect</title>
@@ -167,20 +181,6 @@
       <description>Ohio State handed Michigan its worst loss in the history, 45-0, of the rivalry as Jeremiah Smith added to his Heisman Trophy campaign.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7819321/2026/11/28/ohio-state-michigan-score-football-recap/</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multiple Ohio State-Michigan scuffles break out, benches clear in 45-0 rout</title>
-      <link>https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</link>
-      <description>Michigan and Ohio State players got into multiple fights during (and before) their rivalry game on Saturday.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Big Ten title game scenarios reset: How Iowa, Wisconsin wins alter picture</title>
-      <link>https://www.nytimes.com/athletic/7817997/2026/11/27/big-ten-title-game-scenarios-after-iowa-wisconsin-wins/</link>
-      <description>Friday's results eliminated USC and Ohio State, but four Big Ten teams still have a chance to make the conference title game.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7817997/2026/11/27/big-ten-title-game-scenarios-after-iowa-wisconsin-wins/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
