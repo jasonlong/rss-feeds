@@ -8,12 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:15:42 +0000</lastBuildDate>
-    <item>
-      <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</guid>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 19:10:26 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -176,6 +171,13 @@
       <link>https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</link>
       <description>The 8-2 Broncos face the 6-4 Steelers, who now have Mason Rudolph at QB. The game is on Prime, but no subscription is required to watch it.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Who’s the real turkey in the Rodgers-McCarthy Steelers breakup? Plus AFC North bargains, picks</title>
+      <link>https://www.nytimes.com/athletic/7812674/2026/11/27/rodgers-mccarthy-steelers-breakup-afc-north-thanksgiving/</link>
+      <description>The AFC North Whiparound covers an explosive breakup, the division’s playoff future and more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812674/2026/11/27/rodgers-mccarthy-steelers-breakup-afc-north-thanksgiving/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
