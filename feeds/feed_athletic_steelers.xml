@@ -8,7 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:17:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:16:10 +0000</lastBuildDate>
+    <item>
+      <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</guid>
+    </item>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -171,13 +176,6 @@
       <link>https://www.nytimes.com/athletic/7814841/2026/11/27/mason-rudolph-steelers-starter-aaron-rodgers-release/</link>
       <description>The 31-year-old veteran quarterback has a chance to state his case for the Steelers' 2027 starting QB job.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7814841/2026/11/27/mason-rudolph-steelers-starter-aaron-rodgers-release/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recapping Mike McCarthy and Aaron Rodgers' second marriage, from beginning to end</title>
-      <link>https://www.nytimes.com/athletic/7812336/2026/11/27/aaron-rodgers-mike-mccarthy-benching-timeline/</link>
-      <description>Before their falling out, McCarthy and Rodgers were excited to reunite on the Pittsburgh Steelers.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812336/2026/11/27/aaron-rodgers-mike-mccarthy-benching-timeline/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
