@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:13:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:11:39 +0000</lastBuildDate>
     <item>
       <title>DSPy: The Ultimate Guide</title>
       <link>https://every.to/guides/dspy-the-ultimate-guide</link>
       <description>How to stop handwriting prompts, start measuring them, and let AI rewrite them for you</description>
       <guid isPermaLink="false">https://every.to/guides/dspy-the-ultimate-guide</guid>
+    </item>
+    <item>
+      <title>The Secrets to Getting Your Company to Adopt AI</title>
+      <link>https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai</link>
+      <description>Pairing skeptics with evangelists, agreeing on a common definition of ‘good enough,’ and building an AI library can help organizations run more efficiently</description>
+      <guid isPermaLink="false">https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Let Your Agent Learn on the Job</title>
