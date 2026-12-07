@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:14:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:13:55 +0000</lastBuildDate>
     <item>
       <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</link>
@@ -29,13 +29,6 @@
       <link>https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</link>
       <description>Pittsburgh's defense has stood up and taken control amid a stretch that could have torn the team apart.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Bears are roaring, and Todd Monken’s Browns are having a blast: Sando's Pick Six</title>
-      <link>https://www.nytimes.com/athletic/7844207/2026/12/07/bears-jaguars-caleb-williams-nfl-week-13/</link>
-      <description>We also dig into the Ravens' organizational erosion, a trend behind the increase in quarterback injuries and much more.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7844207/2026/12/07/bears-jaguars-caleb-williams-nfl-week-13/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -176,6 +169,13 @@
       <link>https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</link>
       <description>Find out how to watch the Denver Broncos play the Pittsburgh Steelers, with time, TV channel and streaming information.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Broncos vs. Steelers Black Friday game watch guide: Pittsburgh enters post-Aaron Rodgers era</title>
+      <link>https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</link>
+      <description>The 8-2 Broncos face the 6-4 Steelers, who now have Mason Rudolph at QB. The game is on Prime, but no subscription is required to watch it.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
