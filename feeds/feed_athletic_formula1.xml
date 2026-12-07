@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:13:09 +0000</lastBuildDate>
+    <item>
+      <title>McLaren's F1 season ended with an expensive penalty – and a car that can contend</title>
+      <link>https://www.nytimes.com/athletic/7843305/2026/12/07/mclaren-f1-abu-dhabi-penalty/</link>
+      <description>Red Bull took third in the team standings by a point, but McLaren's late-season surge has it eyeing both titles in 2027</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7843305/2026/12/07/mclaren-f1-abu-dhabi-penalty/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>McLaren loses out on third in F1 constructors' championship after post-race Lando Norris penalty</title>
       <link>https://www.nytimes.com/athletic/7841398/2026/12/06/norris-mclaren-constructors-championship-red-bull/</link>
@@ -169,13 +176,6 @@
       <description>Mercedes' high-speed corner edge proved decisive in the penultimate round, leaving the rest of the field with work to do over the winter.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7821480/2026/11/29/qatar-grand-prix-recap-kimi-antonelli-win-george-russell/</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI is changing F1. But the teams only want it supporting their human endeavor stories</title>
-      <link>https://www.nytimes.com/athletic/7814254/2026/11/28/f1-ai-history-machine-learning/</link>
-      <description>AI use is booming in F1. But the championship's previous use of data analysis goes back decades and is still key to winning races.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7814254/2026/11/28/f1-ai-history-machine-learning/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Welcome to F1's new era of 'speed chess,' where every pass comes with a price</title>

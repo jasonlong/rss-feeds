@@ -8,11 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:13:10 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Who are the 12 College Football Playoff teams? How they got here and what to expect</title>
+      <link>https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/</link>
+      <description>What you need to know about all 12 teams that made this year's College Football Playoff bracket.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Do the Big Ten's biggest programs love ball? Teams should make better effort to play in bowls</title>
@@ -173,13 +180,6 @@
       <link>https://www.nytimes.com/athletic/7817997/2026/11/27/big-ten-title-game-scenarios-after-iowa-wisconsin-wins/</link>
       <description>Friday's results eliminated USC and Ohio State, but four Big Ten teams still have a chance to make the conference title game.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7817997/2026/11/27/big-ten-title-game-scenarios-after-iowa-wisconsin-wins/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>In this Ohio State-Michigan matchup, how high are the stakes? Should a coach be fired?</title>
-      <link>https://www.nytimes.com/athletic/7813053/2026/11/27/ohio-state-michigan-mailbag-stakes-coach-firing/</link>
-      <description>This is the first time since 1966 that both Ohio State and Michigan enter their showdown with four or more losses.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7813053/2026/11/27/ohio-state-michigan-mailbag-stakes-coach-firing/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
