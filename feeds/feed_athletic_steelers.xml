@@ -8,7 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:13:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:11:49 +0000</lastBuildDate>
+    <item>
+      <title>NFL Week 14 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -18,6 +23,20 @@
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>NFL QB stock report, Week 14: From Tommy DeVito to Shedeur Sanders, backups are having a moment</title>
+      <link>https://www.nytimes.com/athletic/7845273/2026/12/08/nfl-qb-ranking-stock-tommy-devito-shedeur-sanders/</link>
+      <description>The 2026 NFL season has become the year of the backup quarterback.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7845273/2026/12/08/nfl-qb-ranking-stock-tommy-devito-shedeur-sanders/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
+      <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
+      <description>With the 49ers firmly entrenched at No. 1, we explore the best-case scenario for each team for the rest of the regular season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL playoff picture after Week 13: Patriots upset Bills, keep Buffalo from running away with AFC</title>
@@ -157,27 +176,6 @@
       <link>https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</link>
       <description>Pittsburgh's defense scored two first-half touchdowns as the Steelers cruised to a 27-5 victory over Denver on Friday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to watch Broncos vs. Steelers: TV channel and streaming options for November 27</title>
-      <link>https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</link>
-      <description>Find out how to watch the Denver Broncos play the Pittsburgh Steelers, with time, TV channel and streaming information.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Broncos vs. Steelers Black Friday game watch guide: Pittsburgh enters post-Aaron Rodgers era</title>
-      <link>https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</link>
-      <description>The 8-2 Broncos face the 6-4 Steelers, who now have Mason Rudolph at QB. The game is on Prime, but no subscription is required to watch it.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7812477/2026/11/27/nfl-black-friday-game-broncos-steelers-aaron-rodgers/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aaron Rodgers attempted a coup. Is there a team that would take him on now?</title>
-      <link>https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</link>
-      <description>Whether his actions were justified or not, they will be a factor for any team that might consider signing him.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7815224/2026/11/27/aaron-rodgers-mike-mccarthy-power-struggle/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
