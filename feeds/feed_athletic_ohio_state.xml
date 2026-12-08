@@ -8,11 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:11:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:30:47 +0000</lastBuildDate>
+    <item>
+      <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
+      <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Ohio State WR Jeremiah Smith, trio of quarterbacks named Heisman Trophy finalists</title>
+      <link>https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</link>
+      <description>Utah's Devon Dampier, Wake Forest's Gio Lopez, Miami's Darian Mensah will join Smith at Heisman Trophy ceremony Saturday in New York.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ready for 24-team Playoff era? Here's how the bracket would look with this year's rankings</title>
@@ -166,20 +178,6 @@
       <link>https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/</link>
       <description>The Wolverines’ 45-point loss to Ohio State on Saturday was their worst in the 122-year rivalry history.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Worst Ohio State-Michigan game in 60 years should leave fans of both feeling upset</title>
-      <link>https://www.nytimes.com/athletic/7819454/2026/11/28/ohio-state-michigan-shutout-day-whittingham/</link>
-      <description>Ohio State's 45-0 domination of Michigan on Saturday actually spoke ill of how both teams' seasons ended up in 2026.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819454/2026/11/28/ohio-state-michigan-shutout-day-whittingham/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ohio State finds hope by humiliating Michigan. Will rivalry shutout doom Kyle Whittingham?</title>
-      <link>https://www.nytimes.com/athletic/7819321/2026/11/28/ohio-state-michigan-score-football-recap/</link>
-      <description>Ohio State handed Michigan its worst loss in the history, 45-0, of the rivalry as Jeremiah Smith added to his Heisman Trophy campaign.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7819321/2026/11/28/ohio-state-michigan-score-football-recap/</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
