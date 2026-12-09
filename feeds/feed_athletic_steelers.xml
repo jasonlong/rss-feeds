@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:14:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:13:08 +0000</lastBuildDate>
     <item>
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
@@ -23,6 +23,13 @@
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>NFL spread, straight-up picks: Bears, Jaguars, Lions top Week 14 confidence rankings</title>
+      <link>https://www.nytimes.com/athletic/7850438/2026/12/09/nfl-spread-straight-up-picks-confidence-bears-jaguars-lions-week-14/</link>
+      <description>Nick Kostos ranks straight up and against the spread picks for every Week 14 NFL game.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7850438/2026/12/09/nfl-spread-straight-up-picks-confidence-bears-jaguars-lions-week-14/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
@@ -169,13 +176,6 @@
       <link>https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</link>
       <description>Pittsburgh's defense scored two first-half touchdowns as the Steelers cruised to a 27-5 victory over Denver on Friday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to watch Broncos vs. Steelers: TV channel and streaming options for November 27</title>
-      <link>https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</link>
-      <description>Find out how to watch the Denver Broncos play the Pittsburgh Steelers, with time, TV channel and streaming information.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7816311/2026/11/27/broncos-vs-steelers-stream-how-to-watch-nov-27/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
