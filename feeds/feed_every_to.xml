@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:10:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:14:08 +0000</lastBuildDate>
     <item>
       <title>DSPy: The Ultimate Guide</title>
       <link>https://every.to/guides/dspy-the-ultimate-guide</link>
       <description>How to stop handwriting prompts, start measuring them, and let AI rewrite them for you</description>
       <guid isPermaLink="false">https://every.to/guides/dspy-the-ultimate-guide</guid>
+    </item>
+    <item>
+      <title>The NSA Asked AI Labs to Please Stop</title>
+      <link>https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c</link>
+      <description>Plus: A Sequoia partner and a hedge fund CEO on whether AI is overvalued, agents that pick their own work, and the apps our team runs them in</description>
+      <guid isPermaLink="false">https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>This Is What the Future of Work Will Look Like</title>
@@ -42,13 +49,6 @@
       <description>OpenAI adopted the title to put mission ahead of rank. A decade later, the company has changed, and so has the meaning of the title.</description>
       <guid isPermaLink="false">https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Code Projects Makes Everyone a Director</title>
-      <link>https://every.to/context-window/claude-code-projects-makes-everyone-a-director</link>
-      <description>Plus: Amazon’s open-weights coding model and a skill for an AI leadership coach</description>
-      <guid isPermaLink="false">https://every.to/context-window/claude-code-projects-makes-everyone-a-director</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
