@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:14:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:13:46 +0000</lastBuildDate>
     <item>
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
@@ -23,6 +23,13 @@
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+    </item>
+    <item>
+      <title>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became much more</title>
+      <link>https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</link>
+      <description>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became something more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL picks against the spread for Week 14: Back the Bills at Lambeau and Burrow to beat the Chiefs</title>
@@ -169,13 +176,6 @@
       <link>https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</link>
       <description>The Steelers punctuated a tumultuous week with a win that signaled they weren't throwing in the towel on the season.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Al Michaels reads message he says is from Aaron Rodgers during Steelers-Broncos broadcast</title>
-      <link>https://www.nytimes.com/athletic/7817776/2026/11/27/al-michaels-aaron-rodgers-message-steelers-broncos/</link>
-      <description>Rodgers was released by the Steelers on Wednesday.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7817776/2026/11/27/al-michaels-aaron-rodgers-message-steelers-broncos/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
