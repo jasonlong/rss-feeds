@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:13:01 +0000</lastBuildDate>
     <item>
       <title>DSPy: The Ultimate Guide</title>
       <link>https://every.to/guides/dspy-the-ultimate-guide</link>
       <description>How to stop handwriting prompts, start measuring them, and let AI rewrite them for you</description>
       <guid isPermaLink="false">https://every.to/guides/dspy-the-ultimate-guide</guid>
+    </item>
+    <item>
+      <title>What Happens When Power Users Build Their Own Software?</title>
+      <link>https://every.to/source-code/personal-software-with-ai-build-your-own-daw</link>
+      <description>After years of making music in Ableton, I finally got to design a digital audio workstation around the way I wanted to work</description>
+      <guid isPermaLink="false">https://every.to/source-code/personal-software-with-ai-build-your-own-daw</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The NSA Asked AI Labs to Please Stop</title>
@@ -42,13 +49,6 @@
       <description>Plus: Jason Fried on what cheap code does to SaaS, and a Google model that predicts how cells respond to drugs</description>
       <guid isPermaLink="false">https://every.to/context-window/your-agent-should-learn-on-the-job</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Happens When Everyone Is a Member of Technical Staff?</title>
-      <link>https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff</link>
-      <description>OpenAI adopted the title to put mission ahead of rank. A decade later, the company has changed, and so has the meaning of the title.</description>
-      <guid isPermaLink="false">https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
