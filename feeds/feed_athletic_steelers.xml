@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:15:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:14:08 +0000</lastBuildDate>
     <item>
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
@@ -30,20 +30,6 @@
       <description>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became something more.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL picks against the spread for Week 14: Back the Bills at Lambeau and Burrow to beat the Chiefs</title>
-      <link>https://www.nytimes.com/athletic/7848468/2026/12/10/ats-picks-nfl-week-14/</link>
-      <description>The Bills will be just fine if they lean again on James Cook. Meanwhile, as everyone turns on the Bengals, we like them to upset the Chiefs.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7848468/2026/12/10/ats-picks-nfl-week-14/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL spread, straight-up picks: Bears, Jaguars, Lions top Week 14 confidence rankings</title>
-      <link>https://www.nytimes.com/athletic/7850438/2026/12/09/nfl-spread-straight-up-picks-confidence-bears-jaguars-lions-week-14/</link>
-      <description>Nick Kostos ranks straight up and against the spread picks for every Week 14 NFL game.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7850438/2026/12/09/nfl-spread-straight-up-picks-confidence-bears-jaguars-lions-week-14/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
@@ -176,6 +162,20 @@
       <link>https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</link>
       <description>The Steelers punctuated a tumultuous week with a win that signaled they weren't throwing in the towel on the season.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Al Michaels reads message he says is from Aaron Rodgers during Steelers-Broncos broadcast</title>
+      <link>https://www.nytimes.com/athletic/7817776/2026/11/27/al-michaels-aaron-rodgers-message-steelers-broncos/</link>
+      <description>Rodgers was released by the Steelers on Wednesday.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7817776/2026/11/27/al-michaels-aaron-rodgers-message-steelers-broncos/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Steelers dominate Broncos days after releasing Aaron Rodgers as Bo Nix struggles</title>
+      <link>https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</link>
+      <description>Pittsburgh's defense scored two first-half touchdowns as the Steelers cruised to a 27-5 victory over Denver on Friday.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7816826/2026/11/27/steelers-broncos-nfl-week-12-score-result-takeaways/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
