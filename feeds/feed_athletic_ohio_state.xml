@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:13:42 +0000</lastBuildDate>
     <item>
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
@@ -18,6 +18,20 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>College football Freshman All-America team: Jesse Legree, Luke Wafle and more</title>
+      <link>https://www.nytimes.com/athletic/7845130/2026/12/11/college-football-freshman-all-america-team-legree-oregon-state-wafle-usc/</link>
+      <description>USC, which signed the No. 1 class in the 2026 recruiting cycle, placed three players on the first team and another on the second team.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7845130/2026/12/11/college-football-freshman-all-america-team-legree-oregon-state-wafle-usc/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ohio State's NFL receivers are in awe of Jeremiah Smith: 'He's No. 1, to be honest'</title>
+      <link>https://www.nytimes.com/athletic/7847809/2026/12/11/jeremiah-smith-ohio-state-wide-receivers-legacy/</link>
+      <description>With the Heisman Trophy ceremony on tap, former Buckeyes stars weighed in on their record-setting protégé.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7847809/2026/12/11/jeremiah-smith-ohio-state-wide-receivers-legacy/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Heisman Trophy odds: Jeremiah Smith huge favorite, but does Devon Dampier have a chance?</title>
@@ -165,20 +179,6 @@
       <description>Beating Michigan 45-0 allowed Ohio State to temporarily exhale after a disappointing season. So what comes next?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7824995/2026/12/01/ohio-state-michigan-ryan-day-2027/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks</title>
-      <link>https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/</link>
-      <description>Mario Cristobal has significantly elevated Miami's recruiting since arriving in 2021, and his 2027 class could be his best work yet.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Heisman Trophy odds: Jeremiah Smith huge favorite to win award after OSU rolls Michigan</title>
-      <link>https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</link>
-      <description>Jeremiah Smith is viewed as a near-lock to win the Heisman Trophy. Can any other contenders flip things in the final week?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
