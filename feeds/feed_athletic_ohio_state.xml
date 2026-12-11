@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:14:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:16:13 +0000</lastBuildDate>
     <item>
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
@@ -18,6 +18,13 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Matt Patricia resigns after two years as Ohio State defensive coordinator</title>
+      <link>https://www.nytimes.com/athletic/7855408/2026/12/11/matt-patricia-ohio-state-resignation/</link>
+      <description>Matt Patricia was the highest-paid assistant in college football in his second season at Ohio State, but the Buckeyes finished 8-4.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7855408/2026/12/11/matt-patricia-ohio-state-resignation/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>College football Freshman All-America team: Jesse Legree, Luke Wafle and more</title>
@@ -171,13 +178,6 @@
       <link>https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/</link>
       <description>The top five of the College Football Playoff rankings remained the same Tuesday, but Iowa is now in the bracket and Alabama has fallen out.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can Ohio State build on its rout of Michigan? Seven thoughts on bouncing back from 8-4</title>
-      <link>https://www.nytimes.com/athletic/7824995/2026/12/01/ohio-state-michigan-ryan-day-2027/</link>
-      <description>Beating Michigan 45-0 allowed Ohio State to temporarily exhale after a disappointing season. So what comes next?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7824995/2026/12/01/ohio-state-michigan-ryan-day-2027/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
