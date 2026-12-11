@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:14:43 +0000</lastBuildDate>
     <item>
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
@@ -18,6 +18,13 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Heisman Trophy odds: Jeremiah Smith huge favorite, but does Devon Dampier have a chance?</title>
+      <link>https://www.nytimes.com/athletic/7847843/2026/12/11/heisman-trophy-odds-smith-dampier-lopez-mensah/</link>
+      <description>Jeremiah Smith is the clear favorite to win the award heading into Saturday's ceremony. Let's look back at how the odds moved.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7847843/2026/12/11/heisman-trophy-odds-smith-dampier-lopez-mensah/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Which college football teams got the most and least for their money in the 2026 season?</title>
@@ -171,13 +178,6 @@
       <link>https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</link>
       <description>Jeremiah Smith is viewed as a near-lock to win the Heisman Trophy. Can any other contenders flip things in the final week?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Re-ranking 138 college football teams after the 2026 regular season: Good luck, CFP committee</title>
-      <link>https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/</link>
-      <description>Alabama hasn't always gotten the benefit of the doubt from the committee. People remember the times it got in, not the time it didn't.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
