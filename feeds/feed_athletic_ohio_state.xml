@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:15:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:11:12 +0000</lastBuildDate>
     <item>
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
@@ -18,6 +18,13 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Julian Sayin announces he'll return to Ohio State in 2027</title>
+      <link>https://www.nytimes.com/athletic/7859819/2026/12/13/julian-sayin-return-ohio-state-2027/</link>
+      <description>The California native threw for 2,007 yards, 19 touchdowns and four interceptions in seven games before injuring his elbow in October.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7859819/2026/12/13/julian-sayin-return-ohio-state-2027/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Nothing could stop Heisman winner Jeremiah Smith from becoming an Ohio State icon</title>
@@ -172,13 +179,6 @@
       <description>Ohio State loaded up on quality offensive and defensive linemen as it signed 24 recruits in a highly regarded class Wednesday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7831655/2026/12/03/ohio-state-recruiting-class-2027/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Notre Dame holds slight lead over Miami for Class of 2027 recruiting crown</title>
-      <link>https://www.nytimes.com/athletic/7831767/2026/12/02/college-football-recruiting-signing-day-notre-dame-miami/</link>
-      <description>Notre Dame and Miami combined to sign 11 of the 35 five-star prospects in the 247Sports Composite.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831767/2026/12/02/college-football-recruiting-signing-day-notre-dame-miami/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
