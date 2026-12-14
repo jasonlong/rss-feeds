@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:14:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:21:45 +0000</lastBuildDate>
     <item>
       <title>Introducing the NFL Simulator’s Playoff Assistant</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-simulator-2026-assistant-chat-tool-how-it-works/</link>
@@ -28,13 +28,6 @@
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
-    </item>
-    <item>
-      <title>NFL playoff picture, Week 14: 49ers conquer NFC West; Bills keep AFC lead with dramatic win</title>
-      <link>https://www.nytimes.com/athletic/7857501/2026/12/14/nfl-playoff-picture-week-14-49ers-bills/</link>
-      <description>The 49ers clinched a division title and have their sights set on the No. 1 seed. Can the Bears, or anyone else in the NFC, catch them?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7857501/2026/12/14/nfl-playoff-picture-week-14-49ers-bills/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AFC North Whiparound: What to make of the surprising Browns entering the division race</title>
@@ -175,6 +168,13 @@
       <description>If Rodgers was behaving like such a bad teammate, why has no one in that locker room stepped forward to condemn him or any of his remarks?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7817883/2026/11/28/aaron-rodgers-controversial-history-steelers-mccarthy/</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amid Aaron Rodgers drama, Mike McCarthy's Steelers capture signature win over Broncos</title>
+      <link>https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</link>
+      <description>The Steelers punctuated a tumultuous week with a win that signaled they weren't throwing in the towel on the season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7817943/2026/11/27/steelers-drama-mike-mccarthy-signature-win/</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
