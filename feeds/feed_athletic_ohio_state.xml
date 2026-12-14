@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:16:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:14:42 +0000</lastBuildDate>
     <item>
       <title>Ranking all 52 College Football Playoff games: What's the best CFP game of all time?</title>
       <link>https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/</link>
@@ -24,6 +24,13 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>Submit your Ohio State football questions for Cameron Teague Robinson’s mailbag</title>
+      <link>https://www.nytimes.com/athletic/7863000/2026/12/14/submit-your-ohio-state-football-questions-for-cameron-teague-robinsons-mailbag-3/</link>
+      <description>Ohio State's offseason is underway earlier than expected. What's on your mind about the Buckeyes?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7863000/2026/12/14/submit-your-ohio-state-football-questions-for-cameron-teague-robinsons-mailbag-3/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Julian Sayin announces he'll return to Ohio State in 2027</title>
@@ -171,13 +178,6 @@
       <description>The Buckeyes say they lack enough available players. Big Ten commissioner Tony Petitti says the school looped in the league on its decision.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who's winning Heisman Trophy? Jeremiah Smith may have it locked up entering championship weekend</title>
-      <link>https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</link>
-      <description>With one weekend to go until ballots are due, the Ohio State wide receiver holds a commanding lead in our poll.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
