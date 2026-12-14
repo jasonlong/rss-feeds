@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:14:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:14:49 +0000</lastBuildDate>
+    <item>
+      <title>Ranking all 52 College Football Playoff games: What's the best CFP game of all time?</title>
+      <link>https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/</link>
+      <description>As we enter the final year of the 12-team Playoff, we ranked all 52 CFP games over the last 12 seasons.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/</guid>
+    </item>
     <item>
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
@@ -171,13 +177,6 @@
       <link>https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</link>
       <description>With one weekend to go until ballots are due, the Ohio State wide receiver holds a commanding lead in our poll.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7831275/2026/12/03/heisman-trophy-race-jeremiah-smith-devon-dampier-gio-lopez/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What we learned about Ohio State's top-5 recruiting class on a signing day free from drama</title>
-      <link>https://www.nytimes.com/athletic/7831655/2026/12/03/ohio-state-recruiting-class-2027/</link>
-      <description>Ohio State loaded up on quality offensive and defensive linemen as it signed 24 recruits in a highly regarded class Wednesday.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831655/2026/12/03/ohio-state-recruiting-class-2027/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
