@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:17:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:11:12 +0000</lastBuildDate>
+    <item>
+      <title>The Browser Company's Next Act</title>
+      <link>https://every.to/p/the-browser-companys-next-act</link>
+      <description>Josh Miller earned a cult following for reinventing the browser, then a backlash when he killed it. Can he take his new AI browser mainstream and still make it feel like art?</description>
+      <guid isPermaLink="false">https://every.to/p/the-browser-companys-next-act</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vibe Check: Dia Makes a Better Browser Than an AI Assistant</title>
+      <link>https://every.to/vibe-check/vibe-check-dia-update</link>
+      <description>Dia is the best-designed browser we've tried, and its AI has moments of magic. But for now, it's a promising browser, not an AI assistant we'd pay for</description>
+      <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-dia-update</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Vibe Check: Skydive Lets ChatGPT Operate Your Mac at the Speed of Conversation</title>
       <link>https://every.to/vibe-check/vibe-check-open-ai-skydive</link>
@@ -43,20 +57,6 @@
       <description>Plus: A Sequoia partner and a hedge fund CEO on whether AI is overvalued, agents that pick their own work, and the apps our team runs them in</description>
       <guid isPermaLink="false">https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>This Is What the Future of Work Will Look Like</title>
-      <link>https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like</link>
-      <description>If AI can learn any job done remotely, your job becomes gathering what never gets written down</description>
-      <guid isPermaLink="false">https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Secrets to Getting Your Company to Adopt AI</title>
-      <link>https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai</link>
-      <description>Pairing skeptics with evangelists, agreeing on a common definition of ‘good enough,’ and building an AI library can help organizations run more efficiently</description>
-      <guid isPermaLink="false">https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
