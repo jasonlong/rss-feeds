@@ -8,19 +8,26 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:10:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:09:08 +0000</lastBuildDate>
     <item>
-      <title>The Browser Company’s Next Act</title>
-      <link>https://every.to/p/the-browser-companys-next-act</link>
-      <description>Josh Miller earned a cult following for reinventing the browser, then a backlash when he killed it. Can he take his new AI browser mainstream and still make it feel like art?</description>
-      <guid isPermaLink="false">https://every.to/p/the-browser-companys-next-act</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Vibe Shift: Astra 6.3 Is Built for Persistent Work</title>
+      <link>https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027</link>
+      <description>Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.</description>
+      <guid isPermaLink="false">https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Vibe Check: Dia Makes a Better Browser Than an AI Assistant</title>
       <link>https://every.to/vibe-check/vibe-check-dia-update</link>
       <description>Dia is the best-designed browser we've tried, and its AI has moments of magic. But for now, it's a promising browser, not an AI assistant we'd pay for</description>
       <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-dia-update</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Browser Company’s Next Act</title>
+      <link>https://every.to/p/the-browser-companys-next-act</link>
+      <description>Josh Miller earned a cult following for reinventing the browser, then a backlash when he killed it. Can he take his new AI browser mainstream and still make it feel like art?</description>
+      <guid isPermaLink="false">https://every.to/p/the-browser-companys-next-act</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -50,13 +57,6 @@
       <description>I used AI to build my dream music production app. Soon, more professionals will be able to do the same.</description>
       <guid isPermaLink="false">https://every.to/source-code/personal-software-with-ai-build-your-own-daw</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The NSA Asked AI Labs to Please Stop</title>
-      <link>https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c</link>
-      <description>Plus: A Sequoia partner and a hedge fund CEO on whether AI is overvalued, agents that pick their own work, and the apps our team runs them in</description>
-      <guid isPermaLink="false">https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
