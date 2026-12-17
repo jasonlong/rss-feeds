@@ -8,7 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:09:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:11:52 +0000</lastBuildDate>
+    <item>
+      <title>How to Fine-tune Your Own Model</title>
+      <link>https://every.to/guides/how-to-fine-tune-your-own-model</link>
+      <description>Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run</description>
+      <guid isPermaLink="false">https://every.to/guides/how-to-fine-tune-your-own-model</guid>
+    </item>
     <item>
       <title>Vibe Shift: Astra 6.3's Persistence Won Us Over</title>
       <link>https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027</link>
@@ -50,13 +56,6 @@
       <description>It took OpenAI all of three weeks to fix most of what we hated about GPT-6.2 Astra. Most of us still aren’t switching back.</description>
       <guid isPermaLink="false">https://every.to/vibe-check/gpt-6-3</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Let’s Think Bigger About Personal Software</title>
-      <link>https://every.to/source-code/personal-software-with-ai-build-your-own-daw</link>
-      <description>I used AI to build my dream music production app. Soon, more professionals will be able to do the same.</description>
-      <guid isPermaLink="false">https://every.to/source-code/personal-software-with-ai-build-your-own-daw</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
