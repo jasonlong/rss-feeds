@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:10:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:10:17 +0000</lastBuildDate>
     <item>
       <title>Ranking all 52 College Football Playoff games: What's the best CFP game of all time?</title>
       <link>https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/</link>
@@ -24,6 +24,13 @@
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
+    </item>
+    <item>
+      <title>What does Julian Sayin's return mean? Plus Blake Baker, more Ohio State mailbag questions</title>
+      <link>https://www.nytimes.com/athletic/7868224/2026/12/17/ohio-state-transfer-portal-coaches-2027/</link>
+      <description>Answering your Ohio State football questions with a busy offseason already underway in Columbus.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7868224/2026/12/17/ohio-state-transfer-portal-coaches-2027/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ohio State hiring LSU's Blake Baker as next defensive coordinator: Source</title>
@@ -171,13 +178,6 @@
       <description>Georgia, Utah, Notre Dame, Wake Forest and Texas are atop the latest AP Top 25 college football rankings after conference championships.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7841035/2026/12/06/ap-top-25-rankings-cfp-wake-forest-indiana/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When Notre Dame skipped a bowl, it made the CFP the next year. Ohio State must now follow suit</title>
-      <link>https://www.nytimes.com/athletic/7837610/2026/12/04/ohio-state-football-bowl-opt-out-college-football-playoff/</link>
-      <description>Agree or disagree with Ohio State's decision, one thing is clear: The stakes have been raised to maximize the offseason.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7837610/2026/12/04/ohio-state-football-bowl-opt-out-college-football-playoff/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
