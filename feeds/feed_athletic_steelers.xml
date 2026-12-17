@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:10:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:09:55 +0000</lastBuildDate>
     <item>
       <title>NFL Week 15 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
@@ -29,20 +29,6 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
-    </item>
-    <item>
-      <title>NFL Week 15 ATS picks: It's elimination weekend, and a lot of bad coaches can finally exhale</title>
-      <link>https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/</link>
-      <description>How is it possible that with so many lousy performances this season no one has gotten fired?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL spread, straight-up picks: Packers, 49ers, Seahawks top Week 15 confidence rankings</title>
-      <link>https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/</link>
-      <description>Nick Kostos ranks straight up and against the spread picks for every Week 15 NFL game.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Steelers stand behind DK Metcalf, but a decision on his future looms larger than ever</title>
@@ -176,6 +162,20 @@
       <description>Elliott has been hampered by a knee injury since last season.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7831307/2026/12/02/deshon-elliott-pittsurgh-steelers-ir/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mike McCarthy arrived as the Steelers' 'stepdad.' Amid Aaron Rodgers drama, is his job safe?</title>
+      <link>https://www.nytimes.com/athletic/7829500/2026/12/02/mike-mccarthy-job-security-pittsburgh-steelers/</link>
+      <description>Steelers players have made clear they still have love for their now-former quarterback.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7829500/2026/12/02/mike-mccarthy-job-security-pittsburgh-steelers/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Steelers DT Derrick Harmon lands on injured reserve for second time this season</title>
+      <link>https://www.nytimes.com/athletic/7828357/2026/12/01/derrick-harmon-ir-pittsburgh-steelers/</link>
+      <description>The 2025 first-round pick missed four games with a foot injury earlier this season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7828357/2026/12/01/derrick-harmon-ir-pittsburgh-steelers/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
