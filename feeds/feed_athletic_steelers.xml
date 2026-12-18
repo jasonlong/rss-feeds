@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:10:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:02 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>AFC North Whiparound: Can anyone catch the Bengals?</title>
+      <link>https://www.nytimes.com/athletic/7871374/2026/12/18/afc-north-division-race-playoffs/</link>
+      <description>Plus, the division's biggest remaining games and best rivalries in a topsy-turvy year.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7871374/2026/12/18/afc-north-division-race-playoffs/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Steelers stand behind DK Metcalf, but a decision on his future looms larger than ever</title>
@@ -169,13 +176,6 @@
       <description>Steelers players have made clear they still have love for their now-former quarterback.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7829500/2026/12/02/mike-mccarthy-job-security-pittsburgh-steelers/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Steelers DT Derrick Harmon lands on injured reserve for second time this season</title>
-      <link>https://www.nytimes.com/athletic/7828357/2026/12/01/derrick-harmon-ir-pittsburgh-steelers/</link>
-      <description>The 2025 first-round pick missed four games with a foot injury earlier this season.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7828357/2026/12/01/derrick-harmon-ir-pittsburgh-steelers/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
