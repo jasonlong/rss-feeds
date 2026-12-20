@@ -8,17 +8,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:10:57 +0000</lastBuildDate>
-    <item>
-      <title>NFL Week 15 Power Rankings: You decide</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</guid>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 22:11:59 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
       <description>A live forecast of the Steelers’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</guid>
+    </item>
+    <item>
+      <title>NFL Week 15 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</guid>
     </item>
     <item>
       <title>Introducing the NFL Simulator’s Playoff Assistant</title>
@@ -29,6 +29,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>Steelers, Ravens tie in yet another ugly AFC North defensive grudge match</title>
+      <link>https://www.nytimes.com/athletic/7877807/2026/12/20/ravens-steelers-nfl-2026-score-result-takeaways/</link>
+      <description>The Steelers would have tied the Bengals for first place in the AFC North with a win.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7877807/2026/12/20/ravens-steelers-nfl-2026-score-result-takeaways/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How to watch Ravens vs. Steelers: TV channel and streaming options for December 20</title>
@@ -169,13 +176,6 @@
       <description>Defensive-minded 49ers coach Mike Nolan took ownership of drafting Alex Smith in 2005, but McCarthy played a key role in the decision.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7832663/2026/12/03/aaron-rodgers-mike-mccarthy-history-49ers-feud/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Steelers safety DeShon Elliott to go on injured reserve: Source</title>
-      <link>https://www.nytimes.com/athletic/7831307/2026/12/02/deshon-elliott-pittsurgh-steelers-ir/</link>
-      <description>Elliott has been hampered by a knee injury since last season.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831307/2026/12/02/deshon-elliott-pittsurgh-steelers-ir/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
