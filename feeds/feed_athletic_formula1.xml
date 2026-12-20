@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:09:31 +0000</lastBuildDate>
+    <item>
+      <title>How GM built Cadillac's F1 engine factory from scratch — and why it's starting over</title>
+      <link>https://www.nytimes.com/athletic/7875848/2026/12/20/cadillac-f1-engine-factory-inside-look/</link>
+      <description>From Walmart folding tables to nine dyno cells, GM's engine chief gives The Athletic an exclusive tour — and lays out his title timeline</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7875848/2026/12/20/cadillac-f1-engine-factory-inside-look/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How do you police AI in Formula 1? For the FIA, the answer involves a stopwatch</title>
       <link>https://www.nytimes.com/athletic/7873043/2026/12/19/how-do-you-police-ai-formula-1-fia-stopwatch/</link>
@@ -175,13 +182,6 @@
       <link>https://www.nytimes.com/athletic/7841188/2026/12/06/max-verstappen-abu-dhabi-gp-win-f1/</link>
       <description>Verstappen put on a high-class performance that may rank among his best wins – and shows that he remains F1's top driver at season's end</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7841188/2026/12/06/max-verstappen-abu-dhabi-gp-win-f1/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Abu Dhabi Grand Prix: Max Verstappen overtakes Oscar Piastri in the penultimate lap to win</title>
-      <link>https://www.nytimes.com/athletic/7840507/2026/12/06/abu-dhabi-grand-prix-briefing-max-verstappen-wins/</link>
-      <description>The season-ending grand prix in Abu Dhabi finishes with Verstappen overtaking race leader Oscar Piastri at the last.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7840507/2026/12/06/abu-dhabi-grand-prix-briefing-max-verstappen-wins/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
