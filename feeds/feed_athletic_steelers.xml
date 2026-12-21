@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:10:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:12:46 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>ESPN's Laura Rutledge says conversation with T.J. Watt was not off the record</title>
+      <link>https://www.nytimes.com/athletic/7880966/2026/12/21/tj-watt-laura-rutledge-mike-mccarthy-steelers-espn/</link>
+      <description>Rutledge said on the Dec. 14 MNF broadcast that Watt told her he hadn't seen much change in Mike McCarthy's involvement with the defense.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7880966/2026/12/21/tj-watt-laura-rutledge-mike-mccarthy-steelers-espn/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mike Tomlin decries Steelers' 'lack of organization' and urgency in OT tie with Ravens</title>
@@ -169,13 +176,6 @@
       <description>Joe Burrow is the last Week 1 QB standing in the division, but the Browns have a chance to tighten the race Sunday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7834751/2026/12/04/afc-north-whiparound-week-13-bengals-browns-steelers-ravens/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL hot seat watch: Which coaches deserve another year, and who needs to go?</title>
-      <link>https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</link>
-      <description>These leaders of struggling teams are coaching for their jobs entering the final six weeks of the regular season.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
