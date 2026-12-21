@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:12:00 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,27 +29,6 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
-    </item>
-    <item>
-      <title>NFL fatal flaws: What could sink every contender, including Kirk Cousins' Vikings: Pick Six</title>
-      <link>https://www.nytimes.com/athletic/7880190/2026/12/21/nfl-week-15-vikings-bengals-steelers-panthers-bills/</link>
-      <description>We also dissect the Panthers' offense, explain why Josh Allen is no Cam Newton (that's a good thing!) and measure Bo Nix's clutch gene.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7880190/2026/12/21/nfl-week-15-vikings-bengals-steelers-panthers-bills/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL Wake-up Call: Missing teeth, a Gatorade bath and a culture conundrum</title>
-      <link>https://www.nytimes.com/athletic/7879869/2026/12/21/nfl-week-15-takeaways-winners-losers/</link>
-      <description>There are still three weeks of the regular season to go, but half of the NFL’s eight divisions have already been decided.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7879869/2026/12/21/nfl-week-15-takeaways-winners-losers/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL playoff picture Week 15: Lions roar back into NFC North race with win over Vikings</title>
-      <link>https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/</link>
-      <description>While the NFC North is still far from settled, four teams have already clinched division titles. That's four down and four to go.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mike Tomlin decries Steelers' 'lack of organization' and urgency in OT tie with Ravens</title>
@@ -176,6 +155,27 @@
       <description>Week 13 offers high-stakes battles between division leaders and a massive AFC showdown on Sunday night.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7834620/2026/12/06/nfl-week-13-what-to-watch/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can the Steelers move on from Aaron Rodgers? Their season depends on it</title>
+      <link>https://www.nytimes.com/athletic/7837329/2026/12/05/pittsburgh-steelers-rodgers-mccarthy-heyward-watt/</link>
+      <description>The remaining Steelers' defense of Rodgers is misguided, focusing on the past and not the present.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7837329/2026/12/05/pittsburgh-steelers-rodgers-mccarthy-heyward-watt/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AFC North Whiparound: QB situations, coach grades and can the Bengals be caught?</title>
+      <link>https://www.nytimes.com/athletic/7834751/2026/12/04/afc-north-whiparound-week-13-bengals-browns-steelers-ravens/</link>
+      <description>Joe Burrow is the last Week 1 QB standing in the division, but the Browns have a chance to tighten the race Sunday.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7834751/2026/12/04/afc-north-whiparound-week-13-bengals-browns-steelers-ravens/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NFL hot seat watch: Which coaches deserve another year, and who needs to go?</title>
+      <link>https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</link>
+      <description>These leaders of struggling teams are coaching for their jobs entering the final six weeks of the regular season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
