@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:09:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:11:05 +0000</lastBuildDate>
     <item>
       <title>How to Fine-tune Your Own Model</title>
       <link>https://every.to/guides/how-to-fine-tune-your-own-model</link>
       <description>Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run</description>
       <guid isPermaLink="false">https://every.to/guides/how-to-fine-tune-your-own-model</guid>
+    </item>
+    <item>
+      <title>Vibe Check: Anthropic’s New Opus Closes In on Fable</title>
+      <link>https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable</link>
+      <description>Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens</description>
+      <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mini-Vibe Check: Gemini Helium Is Light on Cost, Heavy on Follow-up</title>
@@ -42,13 +49,6 @@
       <description>Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.</description>
       <guid isPermaLink="false">https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vibe Check: Dia Makes a Better Browser Than an AI Assistant</title>
-      <link>https://every.to/vibe-check/vibe-check-dia-update</link>
-      <description>Dia is the best-designed browser we've tried, and its AI has moments of magic. But for now, it's a promising browser, not an AI assistant we'd pay for</description>
-      <guid isPermaLink="false">https://every.to/vibe-check/vibe-check-dia-update</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Browser Company’s Next Act</title>
