@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:14:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:13:40 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>NFL playoff picture Week 15: Lions roar back into NFC North race with win over Vikings</title>
+      <link>https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/</link>
+      <description>While the NFC North is still far from settled, four teams have already clinched division titles. That's four down, and four to go.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mike Tomlin decries Steelers' 'lack of organization' and urgency in OT tie with Ravens</title>
@@ -169,13 +176,6 @@
       <description>Joe Burrow is the last Week 1 QB standing in the division, but the Browns have a chance to tighten the race Sunday.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7834751/2026/12/04/afc-north-whiparound-week-13-bengals-browns-steelers-ravens/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL hot seat watch: Which coaches deserve another year, and who needs to go?</title>
-      <link>https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</link>
-      <description>These leaders of struggling teams are coaching for their jobs entering the final six weeks of the regular season.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7831478/2026/12/03/nfl-hot-seat-coaches-2026-keep-or-fire/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
