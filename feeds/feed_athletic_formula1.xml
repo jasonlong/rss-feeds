@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:12:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:11:41 +0000</lastBuildDate>
+    <item>
+      <title>2026 F1 end-of-season report cards: Mercedes aces it, but which teams got F's?</title>
+      <link>https://www.nytimes.com/athletic/7873047/2026/12/22/formula-1-team-grades-2026-mercedes-ferrari-red-bull/</link>
+      <description>F1's odd 2026 season is over, so it's time to hand out end-of-term grades. Spoiler: Most of the class has work to do next season.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7873047/2026/12/22/formula-1-team-grades-2026-mercedes-ferrari-red-bull/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Inside Cadillac's year-one F1 struggles — and what success looks like in season two</title>
       <link>https://www.nytimes.com/athletic/7873042/2026/12/21/cadillac-f1-first-season-review/</link>
@@ -176,13 +183,6 @@
       <description>Red Bull took third in the team standings by a point, but McLaren's late-season surge has it eyeing both titles in 2027</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7843305/2026/12/07/mclaren-f1-abu-dhabi-penalty/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>McLaren loses out on third in F1 constructors' championship after post-race Lando Norris penalty</title>
-      <link>https://www.nytimes.com/athletic/7841398/2026/12/06/norris-mclaren-constructors-championship-red-bull/</link>
-      <description>Norris received a five-second time penalty in a decision published three hours after Sunday's Abu Dhabi Grand Prix had ended.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7841398/2026/12/06/norris-mclaren-constructors-championship-red-bull/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Welcome to F1's new era of 'speed chess,' where every pass comes with a price</title>
