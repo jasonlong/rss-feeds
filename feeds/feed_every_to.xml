@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:12:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:10:09 +0000</lastBuildDate>
     <item>
       <title>How to Fine-tune Your Own Model</title>
       <link>https://every.to/guides/how-to-fine-tune-your-own-model</link>
       <description>Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run</description>
       <guid isPermaLink="false">https://every.to/guides/how-to-fine-tune-your-own-model</guid>
+    </item>
+    <item>
+      <title>An Oral History of Arc: ‘We Made a Browser That People Care So Much About’</title>
+      <link>https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about</link>
+      <description>As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last</description>
+      <guid isPermaLink="false">https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Vibe Check: Anthropic’s New Opus Closes In on Fable</title>
@@ -49,13 +56,6 @@
       <description>Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.</description>
       <guid isPermaLink="false">https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Browser Company’s Next Act</title>
-      <link>https://every.to/p/the-browser-companys-next-act</link>
-      <description>Josh Miller earned a cult following for reinventing the browser, then a backlash when he killed it. Can he take his new AI browser mainstream and still make it feel like art?</description>
-      <guid isPermaLink="false">https://every.to/p/the-browser-companys-next-act</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Five Setups for Getting AI to Write Like You</title>
