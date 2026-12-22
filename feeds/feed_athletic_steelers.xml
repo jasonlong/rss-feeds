@@ -8,7 +8,12 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:11:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:10:28 +0000</lastBuildDate>
+    <item>
+      <title>NFL Week 16 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +34,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
+      <link>https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</link>
+      <description>The Lions are roaring after their big win Sunday night, the Browns are falling back and we hand out holiday gifts to every NFL team.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Steelers to start Will Howard in place of injured Mason Rudolph vs. Panthers</title>
@@ -162,20 +174,6 @@
       <description>Find out how to watch the Houston Texans play the Pittsburgh Steelers, with time, TV channel and streaming information.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7841419/2026/12/06/texans-vs-steelers-stream-how-to-watch-dec-6/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL Sunday Playbook: Super Bowl-caliber clash, Battle of Ohio and mission virtually impossible</title>
-      <link>https://www.nytimes.com/athletic/7834620/2026/12/06/nfl-week-13-what-to-watch/</link>
-      <description>Week 13 offers high-stakes battles between division leaders and a massive AFC showdown on Sunday night.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7834620/2026/12/06/nfl-week-13-what-to-watch/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can the Steelers move on from Aaron Rodgers? Their season depends on it</title>
-      <link>https://www.nytimes.com/athletic/7837329/2026/12/05/pittsburgh-steelers-rodgers-mccarthy-heyward-watt/</link>
-      <description>The remaining Steelers' defense of Rodgers is misguided, focusing on the past and not the present.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7837329/2026/12/05/pittsburgh-steelers-rodgers-mccarthy-heyward-watt/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
