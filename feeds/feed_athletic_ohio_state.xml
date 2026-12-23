@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:10:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:15:56 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
@@ -24,6 +24,13 @@
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
+    <item>
+      <title>How does Blake Baker fit at Ohio State? What I learned studying the Buckeyes' new DC</title>
+      <link>https://www.nytimes.com/athletic/7884397/2026/12/23/blake-baker-ohio-state-defensive-coordinator-lsu/</link>
+      <description>Ohio State played too passively at times under Matt Patricia. How will the defense change after Ryan Day hired Baker from LSU?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7884397/2026/12/23/blake-baker-ohio-state-defensive-coordinator-lsu/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Avery Johnson at Notre Dame? Sam Leavitt at Ole Miss? Predicting every P4 starting QB in 2027</title>
@@ -170,13 +177,6 @@
       <link>https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</link>
       <description>For years, coaches talked about the value of extra practices and a chance to see young players in a game. Why has that changed?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>In final year of a 12-team format, a CFP first. No Alabama or Ohio State in the field</title>
-      <link>https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</link>
-      <description>The last time neither program had a chance to win the title entering the postseason was in 2013, the final year of the BCS title game.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
