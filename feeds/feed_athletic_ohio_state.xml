@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:11:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:10:29 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
@@ -24,6 +24,13 @@
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
+    <item>
+      <title>Avery Johnson at Notre Dame? Sam Leavitt at Ole Miss? Predicting every P4 starting QB in 2027</title>
+      <link>https://www.nytimes.com/athletic/7881670/2026/12/23/college-football-starting-qb-predictions-2027/</link>
+      <description>A Big Ten starter could be headed home to the SEC, while the Penn State fanbase is all in on an FCS transfer.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7881670/2026/12/23/college-football-starting-qb-predictions-2027/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>What does Julian Sayin's return mean? Plus Blake Baker, more Ohio State mailbag questions</title>
@@ -170,13 +177,6 @@
       <link>https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</link>
       <description>The last time neither program had a chance to win the title entering the postseason was in 2013, the final year of the BCS title game.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7841562/2026/12/06/college-football-playoff-alabama-ohio-state-out/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AP Top 25: Wake Forest jumps to No. 4, Indiana to eighth in college football rankings</title>
-      <link>https://www.nytimes.com/athletic/7841035/2026/12/06/ap-top-25-rankings-cfp-wake-forest-indiana/</link>
-      <description>Georgia, Utah, Notre Dame, Wake Forest and Texas are atop the latest AP Top 25 college football rankings after conference championships.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7841035/2026/12/06/ap-top-25-rankings-cfp-wake-forest-indiana/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
