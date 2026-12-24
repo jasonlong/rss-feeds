@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:12:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:14:43 +0000</lastBuildDate>
     <item>
       <title>Week 16 NFL playoff picture: A visual guide to every possible scenario, team by team</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-2026-week-16-scenarios/</link>
@@ -39,6 +39,13 @@
       <title>NFL Week 14 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+    </item>
+    <item>
+      <title>What I’m hearing about the NFL’s quarterback crisis, hot seats in Philly and Daniel Jones’ future</title>
+      <link>https://www.nytimes.com/athletic/7886700/2026/12/24/nfl-rumors-news-week-16/</link>
+      <description>Plus, the Saints apparently have a plan and the top 10 Christmas songs.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7886700/2026/12/24/nfl-rumors-news-week-16/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL spread, straight-up picks: Bengals, Texans, Vikings top Week 16 confidence rankings</title>
@@ -164,13 +171,6 @@
       <link>https://www.nytimes.com/athletic/7834677/2026/12/07/nfl-playoff-picture-week-13-bills-patriots-update/</link>
       <description>The Bills still sit atop the AFC, but their hold loosened Sunday. Meanwhile, in the NFC, the 49ers and Bears just keep winning.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7834677/2026/12/07/nfl-playoff-picture-week-13-bills-patriots-update/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Steelers needed a dominant effort on defense and got it — again</title>
-      <link>https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</link>
-      <description>Pittsburgh's defense has stood up and taken control amid a stretch that could have torn the team apart.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7844327/2026/12/07/steelers-win-dominant-defense-texans-sunday-night-football/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
