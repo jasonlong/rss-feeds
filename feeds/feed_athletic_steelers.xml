@@ -8,17 +8,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:09:49 +0000</lastBuildDate>
-    <item>
-      <title>Week 16 NFL playoff picture: A visual guide to every possible scenario, team by team</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-2026-week-16-scenarios/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-2026-week-16-scenarios/</guid>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 18:13:06 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
       <description>A live forecast of the Steelers’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</guid>
+    </item>
+    <item>
+      <title>Week 16 NFL playoff picture: A visual guide to every possible scenario, team by team</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-2026-week-16-scenarios/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-2026-week-16-scenarios/</guid>
     </item>
     <item>
       <title>NFL Week 16 Power Rankings: You decide</title>
@@ -40,6 +40,13 @@
       <link>https://www.nytimes.com/athletic/7886323/2026/12/24/afc-north-whiparound-week-16/</link>
       <description>’Tis the season for buyer’s remorse. What was each organization’s big miss this offseason?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7886323/2026/12/24/afc-north-whiparound-week-16/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NFL Week 16 ATS picks highlight the Giants in Detroit, plus a money-line parlay</title>
+      <link>https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</link>
+      <description>We'll take two of the three underdogs on Christmas Day, the Niners over the Chiefs and Tommy DeVito's Pats to keep rolling.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -167,13 +174,6 @@
       <description>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became something more.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
-      <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
-      <description>With the 49ers firmly entrenched at No. 1, we explore the best-case scenario for each team for the rest of the regular season.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
