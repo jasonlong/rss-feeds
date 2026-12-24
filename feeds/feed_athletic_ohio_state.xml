@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:10:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:28:20 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
@@ -24,6 +24,13 @@
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
+    <item>
+      <title>Villanova basketball player Devin Royal arrested after allegedly driving 143 mph, refusing to pull over</title>
+      <link>https://www.nytimes.com/athletic/7886588/2026/12/23/devin-royal-villanova-speeding-charges-ohio-state/</link>
+      <description>Royal is facing five charges, including two felonies, after late-night chase.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7886588/2026/12/23/devin-royal-villanova-speeding-charges-ohio-state/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How does Blake Baker fit at Ohio State? What I learned studying the Buckeyes' new DC</title>
@@ -171,13 +178,6 @@
       <description>What you need to know about all 12 teams that made this year's College Football Playoff bracket.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Do the Big Ten's biggest programs love ball? Teams should make better effort to play in bowls</title>
-      <link>https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</link>
-      <description>For years, coaches talked about the value of extra practices and a chance to see young players in a game. Why has that changed?</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
