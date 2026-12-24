@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:11:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:11:39 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -43,13 +43,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NFL Week 16 ATS picks highlight the Giants in Detroit, plus a money-line parlay</title>
-      <link>https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</link>
-      <description>We'll take two of the three underdogs on Christmas Day, the Niners over the Chiefs and Tommy DeVito's Pats to keep rolling.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Steelers offense has plenty of questions. Can Will Howard prove he's an answer?</title>
       <link>https://www.nytimes.com/athletic/7886992/2026/12/24/will-howard-pittsburgh-steelers-first-start/</link>
       <description>The second-year QB steps in for his first NFL start on Sunday.</description>
@@ -64,7 +57,7 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What I’m hearing about the NFL’s quarterback crisis, hot seats in Philly and Daniel Jones’ future</title>
+      <title>What I’m hearing about the NFL’s QB crisis, Eagles hot seats and Daniel Jones’ future</title>
       <link>https://www.nytimes.com/athletic/7886700/2026/12/24/nfl-rumors-news-week-16/</link>
       <description>Plus, the Saints apparently have a plan and the top 10 Christmas songs.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7886700/2026/12/24/nfl-rumors-news-week-16/</guid>
@@ -174,6 +167,13 @@
       <description>Plus, how much has each team changed or evolved on both sides of the ball in recent weeks?</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7853256/2026/12/11/afc-north-steelers-bengals-browns-ravens-whiparound/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became much more</title>
+      <link>https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</link>
+      <description>He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became something more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7851140/2026/12/10/max-hurleman-pittsburgh-steelers-aaron-rodgers-final-td-pass/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
