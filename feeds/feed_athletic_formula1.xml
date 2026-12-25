@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:12:08 +0000</lastBuildDate>
-    <item>
-      <title>Five takeaways from our series on F1 and AI: What's left for humans to decide?</title>
-      <link>https://www.nytimes.com/athletic/7884106/2026/12/23/formula-1-ai-fia-rules-takeaways/</link>
-      <description>AI is reading the rulebook and closing in on a former F1 driver's lap times. The sport insists humans still make the final call - for now</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7884106/2026/12/23/formula-1-ai-fia-rules-takeaways/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 08:14:27 +0000</lastBuildDate>
     <item>
       <title>2026 F1 final driver rankings: Kimi Antonelli conquers and Lewis Hamilton returns</title>
       <link>https://www.nytimes.com/athletic/7873044/2026/12/23/f1-driver-rankings-antonelli-hamilton-verstappen/</link>
@@ -183,6 +176,13 @@
       <description>The move positions 16-year-old Dries van Langendonck as the most likely candidate to graduate to F1 with the team in the future.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7847633/2026/12/08/mclaren-driver-development-program-f1-van-langendonck/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lewis Hamilton says he feels two-and-a-half years younger and can fight for F1 title next year</title>
+      <link>https://www.nytimes.com/athletic/7844584/2026/12/07/lewis-hamilton-ferrari-2027-fitness/</link>
+      <description>Hamilton is confident he can compete for the championship next year despite being the second-oldest driver on the grid.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7844584/2026/12/07/lewis-hamilton-ferrari-2027-fitness/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Welcome to F1's new era of 'speed chess,' where every pass comes with a price</title>
