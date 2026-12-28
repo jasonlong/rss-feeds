@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:10:01 +0000</lastBuildDate>
-    <item>
-      <title>Tom Sachs: McDonald’s Catalogue Raisonné</title>
-      <link>https://store.tomsachs.com/products/tom-sachs-mcdonald-s-catalogue-raisonne</link>
-      <description>$25.00 — This is a comprehensive, annotated listing of all the known McDonald’s-related artworks created by Tom Sachs Studio over the last 30 years (1994 – 2024). This, like all other Catalogue Raisonnés, is a living document. If you find errors in our documentation, have a piece that is not documented, or have any other questions or comments, please email info@tomsachs.com. Publication © 2024 All artwork © Tom Sachs Design by Tom Sachs and Fili LatinakisEdited by Fili LatinakisPhotography by Genevieve H...</description>
-      <guid isPermaLink="false">https://store.tomsachs.com/products/tom-sachs-mcdonald-s-catalogue-raisonne</guid>
-      <pubDate>Fri, 26 Jul 2024 11:57:34 -0400</pubDate>
-    </item>
-    <item>
-      <title>Tom Sachs Bronze Book</title>
-      <link>https://store.tomsachs.com/products/tom-sachs-bronze</link>
-      <description>$50.00 — Published on the occasion of:Tom Sachs BronzeNovember 7 - December 13, 2024Acquavella Galleries18 E 79th StNew York, NY 10075 Creative Direction and Design by Yeju ChoiArtwork Photography by Genevieve Hanson Essay by Christine Poggi104 Pages Printed by O.G.M Printing, Padua, Italy ISBN 978-0-9998457-8-3</description>
-      <guid isPermaLink="false">https://store.tomsachs.com/products/tom-sachs-bronze</guid>
-      <pubDate>Wed, 20 Nov 2024 10:22:28 -0500</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 21:09:46 +0000</lastBuildDate>
     <item>
       <title>NikeCraft: General Purpose Shoe</title>
       <link>https://store.tomsachs.com/products/general-purpose-shoe-studio-colorway</link>
@@ -358,6 +344,20 @@
       <description>$200.00 — Worn by Team Grumman during the Space Program. Keeps your tie safe from chainsaws, resin, and Red Beans and Rice. Individually hand-engraved by the artistLimited editionApprox. 1-3/4 inMade in New York City Signature required for delivery. All sales are final. Item will ship in 10 business days and will not arrive before Christmas.</description>
       <guid isPermaLink="false">https://store.tomsachs.com/products/space-program-tie-clip</guid>
       <pubDate>Thu, 17 Dec 2026 14:49:49 -0500</pubDate>
+    </item>
+    <item>
+      <title>NikeCraft: General Purpose Shoe (Brown)</title>
+      <link>https://store.tomsachs.com/products/nikecraft-general-purpose-shoe-brown-1</link>
+      <description>$109.99 — IT TAKES TIME. Beauty is not limited to youth. Novelty gives way to true character, and things of quality improve with wear. From entropy to repair, you and your tools shape one another. These sneakers can be bought—what you do in them cannot. We designed these sneakers for extended play. They are made to be scuffed, shredded, patched, glued, scrubbed, and thrashed again. Everything eventually falls apart, so we design to delay the inevitable, to prolong that sublime space between box-fresh and ...</description>
+      <guid isPermaLink="false">https://store.tomsachs.com/products/nikecraft-general-purpose-shoe-brown-1</guid>
+      <pubDate>Mon, 28 Dec 2026 15:19:13 -0500</pubDate>
+    </item>
+    <item>
+      <title>NikeCraft: General Purpose Shoe (Archive)</title>
+      <link>https://store.tomsachs.com/products/nikecraft-general-purpose-shoe-archive</link>
+      <description>$109.99 — Just because you can doesn’t always mean you should. Resist newness for newness’ sake. Build on a proven foundation and innovate incrementally. Study what came before: its shape, its weight, its colors, who it’s for and what it does. Use, observe, design, build, test, fail, repeat. True development is the practice of continuous refinement. This sneaker is a product of our ongoing research into how our bodies meet the ground. We opened up the archive, wore it out, stripped it down, kept what work...</description>
+      <guid isPermaLink="false">https://store.tomsachs.com/products/nikecraft-general-purpose-shoe-archive</guid>
+      <pubDate>Mon, 28 Dec 2026 15:20:39 -0500</pubDate>
     </item>
   </channel>
 </rss>
