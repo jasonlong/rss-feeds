@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:12:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:10:56 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,20 @@
       <title>NFL Week 15 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</guid>
+    </item>
+    <item>
+      <title>NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues</title>
+      <link>https://www.nytimes.com/athletic/7893477/2026/12/28/nfl-week-16-takeaways-winners-losers/</link>
+      <description>The Steelers, Patriots and Browns are in the mix for postseason berths. They aren't playing like it.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7893477/2026/12/28/nfl-week-16-takeaways-winners-losers/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The drastic change the Packers should consider (but would probably never make): Pick Six</title>
+      <link>https://www.nytimes.com/athletic/7893708/2026/12/28/packers-matt-lafleur-coach-nfl-week-16/</link>
+      <description>We also dig into the Chiefs' upset of the 49ers, Mike McCarthy's mounting problems, the Cardinals' futility, Sean McVay's mistake and more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7893708/2026/12/28/packers-matt-lafleur-coach-nfl-week-16/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Panthers intercept Will Howard 4 times to ruin debut, force QB to bench in win over Steelers</title>
@@ -162,20 +176,6 @@
       <description>The 49ers simply refuse to leave their top spot in our weekly power rankings. But Josh Allen may be back, and the Bengals aren't far behind.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jaguars hand Steelers, Mason Rudolph a dose of reality in dominating Monday night win</title>
-      <link>https://www.nytimes.com/athletic/7863990/2026/12/14/steelers-jaguars-mnf-nfl-week-14-score-result-takeaways/</link>
-      <description>Jacksonville moves closer to clinching the AFC South title, while Pittsburgh loses ground in the AFC North race.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7863990/2026/12/14/steelers-jaguars-mnf-nfl-week-14-score-result-takeaways/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to watch Steelers vs. Jaguars: TV channel and streaming options for December 14</title>
-      <link>https://www.nytimes.com/athletic/7863435/2026/12/14/steelers-vs-jaguars-stream-how-to-watch-dec-14/</link>
-      <description>Find out how to watch the Pittsburgh Steelers play the Jacksonville Jaguars, with time, TV channel and streaming information.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7863435/2026/12/14/steelers-vs-jaguars-stream-how-to-watch-dec-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
