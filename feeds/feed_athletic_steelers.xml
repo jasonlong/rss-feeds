@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:10:18 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -26,9 +26,25 @@
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
     </item>
     <item>
-      <title>NFL Week 15 Power Rankings: You decide</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</guid>
+      <title>Four QBs, 'Fire Mike' chants and Aaron Rodgers' mistake: Why the Steelers collapse is shocking</title>
+      <link>https://www.nytimes.com/athletic/7895230/2026/12/29/pittsburgh-steelers-mccarthy-rodgers-fire/</link>
+      <description>Was Aaron Rodgers ultimately right about the coach who helped him win a Super Bowl?</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7895230/2026/12/29/pittsburgh-steelers-mccarthy-rodgers-fire/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Drew Allar's first Steelers start creates another opportunity for Mike McCarthy</title>
+      <link>https://www.nytimes.com/athletic/7895194/2026/12/29/drew-allar-nfl-debut-mike-mccarthy-steelers/</link>
+      <description>The rookie will be the Steelers' fourth different starting quarterback in a seven-game span.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7895194/2026/12/29/drew-allar-nfl-debut-mike-mccarthy-steelers/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team</title>
+      <link>https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/</link>
+      <description>The power rankings have a new No. 1 team, the red-hot Jets are on the rise and we pick an MVP for every team.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues</title>
@@ -162,20 +178,6 @@
       <description>After cameras caught a sideline outburst at a teammate and a postgame altercation with an opponent, Metcalf is in the spotlight again.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7866930/2026/12/16/dk-metcalf-jaguars-travis-hunter-contract/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Steelers had three chances to beat a playoff team on the road. They struck out</title>
-      <link>https://www.nytimes.com/athletic/7864847/2026/12/15/steelers-loss-jaguars-monday-night-football/</link>
-      <description>Pittsburgh's strategy of relying on its defense and running game failed in another primetime road loss to a team poised for the postseason.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7864847/2026/12/15/steelers-loss-jaguars-monday-night-football/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL Week 15 power rankings: Bills, Broncos, Bengals rising as Chiefs show some cracks</title>
-      <link>https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/</link>
-      <description>The 49ers simply refuse to leave their top spot in our weekly power rankings. But Josh Allen may be back, and the Bengals aren't far behind.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
