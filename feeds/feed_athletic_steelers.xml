@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:12:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:10:08 +0000</lastBuildDate>
     <item>
       <title>NFL Week 17 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 16 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
+    <item>
+      <title>Giants have discussed Aaron Rodgers as New York explores QB options: Source</title>
+      <link>https://www.nytimes.com/athletic/7898546/2026/12/30/aaron-rodgers-giants-qb-signing-mccarthy-winston/</link>
+      <description>After being released by the Steelers, Rodgers is “in the conversation” as the Giants seek their first NFC East title since 2011.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7898546/2026/12/30/aaron-rodgers-giants-qb-signing-mccarthy-winston/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Man vs. machine NFL power rankings, Week 17: Lions' resilience is laudable, but it can't last</title>
@@ -168,13 +175,6 @@
       <link>https://www.nytimes.com/athletic/7879820/2026/12/20/mike-tomlin-decries-steelers-lack-of-organization-tie-ravens/</link>
       <description>The final sequence of Pittsburgh's overtime tie with Baltimore led to plenty of second-guessing — including from the Steelers' former coach.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7879820/2026/12/20/mike-tomlin-decries-steelers-lack-of-organization-tie-ravens/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mike McCarthy's game planning and culture called into question after Steelers tie</title>
-      <link>https://www.nytimes.com/athletic/7879726/2026/12/20/mike-mccarthy-steelers-ravens-tie-game-planning-culture/</link>
-      <description>Jaylen Warren expressed his frustration with the offensive decision-making after another poor performance resulted in a tie with the Ravens.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7879726/2026/12/20/mike-mccarthy-steelers-ravens-tie-game-planning-culture/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
