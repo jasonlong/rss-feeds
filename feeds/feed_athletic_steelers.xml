@@ -8,17 +8,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:09:25 +0000</lastBuildDate>
-    <item>
-      <title>NFL Week 17 Power Rankings: You decide</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</guid>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 20:11:26 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
       <description>A live forecast of the Steelers’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</guid>
+    </item>
+    <item>
+      <title>NFL Week 17 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</link>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</guid>
     </item>
     <item>
       <title>Week 16 NFL playoff picture: A visual guide to every possible scenario, team by team</title>
@@ -29,6 +29,13 @@
       <title>NFL Week 16 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
+    <item>
+      <title>NFL spread, straight-up picks: 49ers, Bills, Bengals top Week 17 confidence rankings</title>
+      <link>https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</link>
+      <description>Nick Kostos ranks straight up and against the spread picks for every Week 17 NFL game.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Giants have discussed Aaron Rodgers as New York explores QB options: Source</title>
@@ -169,13 +176,6 @@
       <description>Rutledge said on the Dec. 14 MNF broadcast that Watt told her he hadn't seen much change in Mike McCarthy's involvement with the defense.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7880966/2026/12/21/tj-watt-laura-rutledge-mike-mccarthy-steelers-espn/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mike Tomlin decries Steelers' 'lack of organization' and urgency in OT tie with Ravens</title>
-      <link>https://www.nytimes.com/athletic/7879820/2026/12/20/mike-tomlin-decries-steelers-lack-of-organization-tie-ravens/</link>
-      <description>The final sequence of Pittsburgh's overtime tie with Baltimore led to plenty of second-guessing — including from the Steelers' former coach.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7879820/2026/12/20/mike-tomlin-decries-steelers-lack-of-organization-tie-ravens/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
