@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:12:10 +0000</lastBuildDate>
-    <item>
-      <title>The best of 2026: Our staff pick their favourite pieces (by their colleagues)</title>
-      <link>https://www.nytimes.com/athletic/7880430/2026/12/30/the-athletic-best-of-2026/</link>
-      <description>From the Manchester City ruling and Balogun's World Cup red card to Eileen Gu and super-shoes, The Athletic covered it all this year...</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7880430/2026/12/30/the-athletic-best-of-2026/</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 15:10:12 +0000</lastBuildDate>
     <item>
       <title>Five takeaways from our series on F1 and AI: What's left for humans to decide?</title>
       <link>https://www.nytimes.com/athletic/7884106/2026/12/23/formula-1-ai-fia-rules-takeaways/</link>
@@ -182,6 +175,13 @@
       <link>https://www.nytimes.com/athletic/7847937/2026/12/08/lewis-hamilton-elon-musk-f1/</link>
       <description>F1 driver Hamilton spoke about child hunger before the Abu Dhabi GP, saying "there’s clearly plenty of money, but in all the wrong places.”</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7847937/2026/12/08/lewis-hamilton-elon-musk-f1/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>McLaren overhauls driver development program, pivots towards younger drivers for future seats</title>
+      <link>https://www.nytimes.com/athletic/7847633/2026/12/08/mclaren-driver-development-program-f1-van-langendonck/</link>
+      <description>The move positions 16-year-old Dries van Langendonck as the most likely candidate to graduate to F1 with the team in the future.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7847633/2026/12/08/mclaren-driver-development-program-f1-van-langendonck/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
