@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:12:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:09:26 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
@@ -24,6 +24,13 @@
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
+    <item>
+      <title>Larry Johnson, longtime Ohio State defensive line coach, retires</title>
+      <link>https://www.nytimes.com/athletic/7898805/2026/12/30/larry-johnson-ohio-state-defensive-line-retires/</link>
+      <description>Johnson’s retirement will usher in a new era at Ohio State not just for the defensive line, but for the defense as a whole.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7898805/2026/12/30/larry-johnson-ohio-state-defensive-line-retires/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Villanova basketball player Devin Royal arrested after allegedly driving 143 mph, refusing to pull over</title>
@@ -170,13 +177,6 @@
       <link>https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</link>
       <description>After conference title games, Wake Forest climbs and Boise State and New Mexico make our top 25, after the committee left out every G6 team.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who are the 12 College Football Playoff teams? How they got here and what to expect</title>
-      <link>https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/</link>
-      <description>What you need to know about all 12 teams that made this year's College Football Playoff bracket.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
