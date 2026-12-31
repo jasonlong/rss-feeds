@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:11:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:19:09 +0000</lastBuildDate>
+    <item>
+      <title>The best of 2026: Our staff pick their favourite pieces (by their colleagues)</title>
+      <link>https://www.nytimes.com/athletic/7880430/2026/12/31/the-athletic-best-of-2026/</link>
+      <description>From the Manchester City ruling and Balogun's World Cup red card to Eileen Gu and super-shoes, The Athletic covered it all this year...</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7880430/2026/12/31/the-athletic-best-of-2026/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Sarah Storey and Lando Norris recognised on New Year Honours List</title>
       <link>https://www.nytimes.com/athletic/7898479/2026/12/30/new-year-honours-list-2027/</link>
@@ -176,13 +183,6 @@
       <description>Enormous success on the track could provide the 20-year-old with a new audience — and a notable commercial portfolio.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7755931/2026/12/09/kimi-antonelli-commercial-opportunities/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>McLaren appealing Lando Norris penalty that cost team third place in F1 constructors’ championship</title>
-      <link>https://www.nytimes.com/athletic/7848417/2026/12/08/mclaren-lando-norris-penalty-appeal-f1/</link>
-      <description>The difference in places in the championship are worth around $10 million in prize money, with sponsorship bonuses also factored in.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7848417/2026/12/08/mclaren-lando-norris-penalty-appeal-f1/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Welcome to F1's new era of 'speed chess,' where every pass comes with a price</title>
