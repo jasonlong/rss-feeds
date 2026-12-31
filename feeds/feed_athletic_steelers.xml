@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:14:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:13:46 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 16 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
+    <item>
+      <title>2026 Pro Bowl rosters: Familiar QBs headline list led by 49ers, Bengals</title>
+      <link>https://www.nytimes.com/athletic/7899761/2026/12/30/nfl-pro-bowl-picks-2026-nfc-afc/</link>
+      <description>The "Pro Bowl Games" are no more, but 88 of the NFL's finest will still carry the Pro Bowler title as an individual achievement.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7899761/2026/12/30/nfl-pro-bowl-picks-2026-nfc-afc/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NFL spread, straight-up picks: 49ers, Bills, Bengals top Week 17 confidence rankings</title>
@@ -168,13 +175,6 @@
       <link>https://www.nytimes.com/athletic/7881689/2026/12/21/will-howard-first-start-mason-rudolph-injury/</link>
       <description>Rudolph sustained a hamstring injury in Pittsburgh's tie with the Baltimore Ravens. Now, Howard will take his first snap outside preseason.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7881689/2026/12/21/will-howard-first-start-mason-rudolph-injury/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESPN's Laura Rutledge says conversation with T.J. Watt was not off the record</title>
-      <link>https://www.nytimes.com/athletic/7880966/2026/12/21/tj-watt-laura-rutledge-mike-mccarthy-steelers-espn/</link>
-      <description>Rutledge said on the Dec. 14 MNF broadcast that Watt told her he hadn't seen much change in Mike McCarthy's involvement with the defense.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7880966/2026/12/21/tj-watt-laura-rutledge-mike-mccarthy-steelers-espn/</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
