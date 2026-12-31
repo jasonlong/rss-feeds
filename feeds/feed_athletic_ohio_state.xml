@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:11:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:10:14 +0000</lastBuildDate>
     <item>
       <title>2026 College Football Playoff projections: Latest odds to advance in the 12-team bracket</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
@@ -24,6 +24,20 @@
       <title>How much do college football roster budgets matter? We’re tracking the results, game by game</title>
       <link>https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/</guid>
+    </item>
+    <item>
+      <title>Dante Moore is back. Kenny Minchey isn’t. Where all Power 4 teams stand at quarterback</title>
+      <link>https://www.nytimes.com/athletic/7894406/2026/12/31/college-football-transfer-portal-quarterbacks-power-4/</link>
+      <description>The crop of available quarterbacks isn't as strong as last season, but there are a lot of teams that need to find a starting signal caller.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7894406/2026/12/31/college-football-transfer-portal-quarterbacks-power-4/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ohio State has its quarterback for 2027. Now it needs portal help at five positions</title>
+      <link>https://www.nytimes.com/athletic/7899352/2026/12/31/ohio-state-transfer-portal-quarterback-position/</link>
+      <description>Julian Sayin is back, but the Buckeyes also need a safety, a pass rusher and a plan if Jeremiah Smith leaves.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7899352/2026/12/31/ohio-state-transfer-portal-quarterback-position/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Larry Johnson, longtime Ohio State defensive line coach, retires</title>
@@ -163,20 +177,6 @@
       <link>https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</link>
       <description>Utah's Devon Dampier, Wake Forest's Gio Lopez, Miami's Darian Mensah will join Smith at Heisman Trophy ceremony Saturday in New York.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ready for 24-team Playoff era? Here's how the bracket would look with this year's rankings</title>
-      <link>https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</link>
-      <description>In a 24-team tournament, the SEC would have led all conferences with eight teams in the field, followed by the Big Ten with seven.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Re-ranking 138 college football teams — and explaining the CFP committee's biggest mistake</title>
-      <link>https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</link>
-      <description>After conference title games, Wake Forest climbs and Boise State and New Mexico make our top 25, after the committee left out every G6 team.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7843586/2026/12/07/college-football-fbs-team-rankings-boise-state/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
