@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:12:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:09:28 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 16 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
+    <item>
+      <title>Chuba Hubbard, Nick Bolton among notable 2027 NFL Pro Bowl snubs</title>
+      <link>https://www.nytimes.com/athletic/7900605/2026/12/31/nfl-pro-bowl-snubs-chuba-hubbard-nick-bolton/</link>
+      <description>Which players missed out on a Pro Bowl nod despite standout seasons? Our writers highlight this year’s biggest snubs.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7900605/2026/12/31/nfl-pro-bowl-snubs-chuba-hubbard-nick-bolton/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AFC North Whiparound: Which division quarterbacks and coaches return in 2027?</title>
@@ -169,13 +176,6 @@
       <description>The Lions are roaring after their big win Sunday night, the Browns are falling back and we hand out holiday gifts to every NFL team.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Steelers to start Will Howard in place of injured Mason Rudolph vs. Panthers</title>
-      <link>https://www.nytimes.com/athletic/7881689/2026/12/21/will-howard-first-start-mason-rudolph-injury/</link>
-      <description>Rudolph sustained a hamstring injury in Pittsburgh's tie with the Baltimore Ravens. Now, Howard will take his first snap outside preseason.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7881689/2026/12/21/will-howard-first-start-mason-rudolph-injury/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
