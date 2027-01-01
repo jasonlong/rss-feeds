@@ -8,12 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:09:50 +0000</lastBuildDate>
-    <item>
-      <title>2026 College Football Playoff projections: Latest odds to advance in the 12-team bracket</title>
-      <link>https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</link>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/</guid>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
     <item>
       <title>Ranking all 56 College Football Playoff games: Where does the Miami-Texas Tech thriller rank?</title>
       <link>https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/</link>
@@ -177,6 +172,13 @@
       <link>https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</link>
       <description>Utah's Devon Dampier, Wake Forest's Gio Lopez, Miami's Darian Mensah will join Smith at Heisman Trophy ceremony Saturday in New York.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ready for 24-team Playoff era? Here's how the bracket would look with this year's rankings</title>
+      <link>https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</link>
+      <description>In a 24-team tournament, the SEC would have led all conferences with eight teams in the field, followed by the Big Ten with seven.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7842699/2026/12/07/cfp-rankings-24-team-bracket-matchups/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
