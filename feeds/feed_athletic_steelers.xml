@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:16:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:09:55 +0000</lastBuildDate>
     <item>
       <title>Pittsburgh Steelers 2026 NFL Playoff Simulator</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/pittsburgh-steelers-season-projections/</link>
@@ -29,6 +29,13 @@
       <title>NFL Week 16 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+    </item>
+    <item>
+      <title>What I’m Hearing: Cowboys’ frustrations with Pickens, Shedeur’s future, NFL coaching buzz</title>
+      <link>https://www.nytimes.com/athletic/7902922/2027/01/02/nfl-news-rumors-pickens-shedeur-nfl-coaches/</link>
+      <description>Plus, Mike McCarthy's path to a second season in Pittsburgh, the Saints' plans to reshuffle, and more.</description>
+      <guid isPermaLink="false">https://www.nytimes.com/athletic/7902922/2027/01/02/nfl-news-rumors-pickens-shedeur-nfl-coaches/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Chuba Hubbard, Nick Bolton among notable 2027 NFL Pro Bowl snubs</title>
@@ -169,13 +176,6 @@
       <description>Nick Kostos ranks straight up and against the spread picks for every Week 16 NFL game.</description>
       <guid isPermaLink="false">https://www.nytimes.com/athletic/7885978/2026/12/23/nfl-spread-straight-up-picks-confidence-bengals-texans-vikings-week-16/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NFL power rankings for Week 16: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
-      <link>https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</link>
-      <description>The Lions are roaring after their big win Sunday night, the Browns are falling back and we hand out holiday gifts to every NFL team.</description>
-      <guid isPermaLink="false">https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
